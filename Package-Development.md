@@ -10,4 +10,4 @@ Library packages are again, much like the library modules in Windower 4. They co
 
 ## Services
 
-Services are a special kind of package - unlike addons, they are not loaded on demand, but at program start and they keep running throughout. Services are designed to be small and do only trivial work sucha as data gathering, with a high degree of availability in mind. They share data and trigger events among libraries and addons.
+Services are a special kind of package - unlike addons, they are not loaded on demand, but at program start and they keep running throughout. Services are designed to be small and do only trivial work such as data gathering, with a high degree of availability in mind. They share data and trigger events among libraries and addons.
