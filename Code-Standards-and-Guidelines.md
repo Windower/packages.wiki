@@ -2,7 +2,7 @@ The following style and design guide applies to libraries and services for Windo
 
 For addons these are not mandatory but recommended, again with some explicitly mentioned exceptions.
 
-### Styling
+### Code Styling
 The [packages](https://github.com/Windower/packages/) repository comes with an [`.editorconfig`](https://github.com/Windower/packages/tree/master/.editorconfig) file for VS Code to help enforce these styling guidelines. VS Code is (for that and other reasons) our recommended editor for package development.
 
 ✔️ Do use UTF-8 (no BOM) as the file encoding.
@@ -32,7 +32,7 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 
 ✔️ Do use ***value*_*modifier*** over ***modifier*_*value***. For example, `hp_max` and not `max_hp`.
 
-### Global state
+### Global State
 ✔️ Do use return values for libraries.
 
 ❌ Do not modify global state for libraries. `require('library')` should not have any effect other than its return value.
@@ -42,7 +42,7 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 ### Syntactic Salt & Sugar
 ✔️ Do not use functions with literal arguments without parentheses. Use `foo('str')` over `foo 'str'` or any derivations thereof.
 
-✔️ Do use `some_t:foo(...)` over `t.foo(some_t, ...)` when available. Do not use metatable hacks just to be able to use this syntax.
+✔️ Do use `some_t:foo(...)` over `t.foo(some_t, ...)` when available, but do not use metatable hacks just to be able to use this syntax.
 
 ### Performance
 ✔️ Do prefer performance over readability and elegance for libraries and services.
