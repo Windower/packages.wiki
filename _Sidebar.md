@@ -1,4 +1,4 @@
-### [About Windower 5](home)
+### [Home](home)
 - [Background and Architecture](Background-and-Architecture)
 - [Default File Locations](Default-File-Locations)
 
