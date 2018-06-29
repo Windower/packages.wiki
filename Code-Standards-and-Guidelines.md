@@ -17,8 +17,8 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 
 ✔️ Do use spaces for indentation.
 
-* 🔹 Use four spaces for code files.
-* 🔹 Use two spaces for XML files.
+> 🔹 Use four spaces for code files.<br>
+> 🔹 Use two spaces for XML files.
 
 ### Variable Scoping
 ✔️ Do use `local` wherever possible, variables should have as narrow a scope as is required.
@@ -28,9 +28,11 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 ### Variable Naming
 ✔️ Do use `snake_case` instead of `camelCase` or `PascalCase`.
 
-✔️ Do use ***value*** over ***value*_current**. For example, `exp` and not `exp_current`.
+✔️ Do use ***value*** over ***value*_current**. 
+> For example, `exp` and not `exp_current`.
 
-✔️ Do use ***value*_*modifier*** over ***modifier*_*value***. For example, `hp_max` and not `max_hp`.
+✔️ Do use ***value*_*modifier*** over ***modifier*_*value***. 
+> For example, `hp_max` and not `max_hp`.
 
 ### Global State
 ✔️ Do use return values for libraries.
@@ -42,12 +44,15 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 ### Syntactic Salt & Sugar
 ✔️ Do not use functions with literal arguments without parentheses. Use `foo('str')` over `foo 'str'` or any derivations thereof.
 
-✔️ Do use `some_t:foo(...)` over `t.foo(some_t, ...)` when available, but do not use metatable hacks just to be able to use this syntax.
+✔️ Do use `some_t:foo(...)` over `t.foo(some_t, ...)` when available.
+> ❌ Do not use metatable hacks just to be able to use this syntax.
 
 ### Performance
 ✔️ Do prefer performance over readability and elegance for libraries and services.
 
-🔹 Addons can approach this as they see fit. Normally they should prefer readability and concise code, but performance-critical sections may reverse those priorities. Ideally there would be a comfortable middle ground.
+🔹 Addons can approach this as they see fit. 
+> Normally they should prefer readability and concise code, but performance-critical sections may reverse those priorities. Ideally there would be a comfortable middle ground.
 
 ### Code Reuse
-❌ Do not reimplement similar mechanisms in multiple libraries. If multiple libraries need to define the same things they would either deserve their own library or an adjustment of core mechanisms to fit those needs.
+❌ Do not reimplement similar mechanisms in multiple libraries. 
+> If multiple libraries need to define the same things they would either deserve their own library or an adjustment of core mechanisms to fit those needs.
