@@ -10,8 +10,9 @@ Version | Version of the package in the following format: `#.#.#.#x`<br> The 2nd
 Type | Type of package: **addon**, **library**, or **service**
 Dependency | Names of any required dependencies for the package.
 
-**Note:** The following packages do not need to be explicitly defined in the dependencies:<br>
-`math`, `string`, `table`, `io`, `os`, `debug`, `bit`, `jit`, `ffi`, `chat`, `command`, `event`, `packet`, `scanner`, `serializer`, `shared`, `ui`, `windower`, `package`, `coroutine`
+> 💡 **Tip**: The following packages do not need to be explicitly defined as dependencies in the manifest:
+>
+>`math`, `string`, `table`, `io`, `os`, `debug`, `bit`, `jit`, `ffi`, `chat`, `command`, `event`, `packet`, `scanner`, `serializer`, `shared`, `ui`, `windower`, `package`, `coroutine`
 
 ## Refreshing the Manifest
 You can refresh the manifest to pick up any changes, such as new dependencies.
