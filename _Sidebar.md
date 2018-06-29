@@ -1,9 +1,8 @@
-### [Home](home)
+### [Home / Getting Started](home)
 - [Background and Architecture](Background-and-Architecture)
 - [Default File Locations](Default-File-Locations)
-
-### [Package Development](Package-Development)
 - [Code Standards and Guidelines](Code-Standards-and-Guidelines)
+- [Package Types](Package-Types)
 - [Package Manifest](Package-Manifest)
 
 ### Library Reference
