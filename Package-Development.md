@@ -1,7 +1,4 @@
-Windower 5 supports several types of user-developed Lua modules, or *packages*:
-1. [Addons](#addons)
-1. [Libraries](#libraries)
-1. [Services](#services)
+Windower 5 supports several types of user-developed Lua modules, or *packages*.
 
 ## Addons
 
@@ -13,4 +10,4 @@ Library packages are again, much like the library modules in Windower 4. They co
 
 ## Services
 
-Services are a special kind of addon - they are not loaded on demand, but on program start and they keep running throughout. Services are designed to be small and do only trivial work sucha as data gathering, with a high degree of availability in mind. They share data and trigger events among libraries and addons.
+Services are a special kind of package - unlike addons, they are not loaded on demand, but at program start and they keep running throughout. Services are designed to be small and do only trivial work sucha as data gathering, with a high degree of availability in mind. They share data and trigger events among libraries and addons.
