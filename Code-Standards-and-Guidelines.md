@@ -37,13 +37,15 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 ### Global State
 ✔️ Do use return values for libraries.
 
-❌ Do not modify global state for libraries. `require('library')` should not have any effect other than its return value.
+❌ Do not modify global state for libraries.
+> `require('library')` should not have any effect other than its return value.
 
 🔹 Exceptions to that are services. 
 > Services may require global state to avoid the garbage collector removing data that is shared across packages using the `shared` library. The results of `shared.new` should be global, as should the table containing the data and environment of the shared data server.
 
 ### Syntactic Salt & Sugar
-✔️ Do not use functions with literal arguments without parentheses. Use `foo('str')` over `foo 'str'` or any derivations thereof.
+❌ Do not use functions with literal arguments without parentheses. 
+> For example, use `foo('str')` over `foo 'str'` or any derivations thereof.
 
 ✔️ Do use `some_t:foo(...)` over `t.foo(some_t, ...)` when available.
 > ❌ Do not use metatable hacks just to be able to use this syntax.
