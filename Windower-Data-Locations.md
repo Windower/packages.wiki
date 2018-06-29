@@ -48,8 +48,8 @@ Variable | Definition
 `%WINDOWER%` | Directory that contains `windower.exe`
 `%SAVEDGAMES%` | `%USERPROFILE%\Saved Games`
 
-## Override Paths
-For development purposes, uou can also override the paths that Windower searches when loading packages. For example, it will load a package from an override path instead of the same package in the default location.
+## Package Override Paths
+For development purposes, you can also override the paths that Windower searches when loading packages. For example, it will load a package from an override path instead of the same package in the default location.
 
 To define override paths, create an XML file at `%LOCALAPPDATA%\Windower\overrides.xml` with the following contents:
 
@@ -59,3 +59,5 @@ To define override paths, create an XML file at `%LOCALAPPDATA%\Windower\overrid
   <path>C:\path\to\packages</path>
 </overrides>
 ```
+
+You can specify multiple paths, and packages found in a path earlier in the list take priority over those found in paths later in the list.
