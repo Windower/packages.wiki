@@ -29,7 +29,7 @@ Create a `paths.xml` file in the same directory as `windower.exe`, with the foll
 </paths>
 ```
 
-Note that each path is optional, and an unspecified path reverts to the default location.
+> **Note:** Each path is optional, and an unspecified path reverts to the default location.
 
 > **Example:** Portable installation with default temporary data location
 > ```xml
