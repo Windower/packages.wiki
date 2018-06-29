@@ -1,6 +1,6 @@
 ### [Home / Getting Started](home)
 - [Background and Architecture](Background-and-Architecture)
-- [Default File Locations](Default-File-Locations)
+- [Windower Data Locations](Windower-Data-Locations)
 - [Code Standards and Guidelines](Code-Standards-and-Guidelines)
 
 ### Package Development

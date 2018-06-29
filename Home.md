@@ -8,8 +8,8 @@ Before starting to develop Lua packages for Windower 5, familiarize yourself wit
 - [Background and Architecture](Background-and-Architecture) <br/>
 Information about the overall Windower 5 design and how it differs from Windower 4.
 
-- [Default File Locations](Default-File-Locations) <br/>
-Details about where Windower 5 stores and looks for various types of data, such as profile data, initialization scripts, and Lua packages.
+- [Windower Data Locations](Windower-Data-Locations) <br/>
+Details about where Windower 5 stores and looks for various types of data, such as profile data, initialization scripts, and Lua packages, as well as how to change these locations.
 
 - [Code Standards and Guidelines](Code-Standards-and-Guidelines) <br/>
 For packages submitted to this official package repository, please try to adhere to the general standards and guidelines. In general, these are mandatory for libraries and services, and recommended for addons.
