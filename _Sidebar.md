@@ -2,6 +2,8 @@
 - [Background and Architecture](Background-and-Architecture)
 - [Default File Locations](Default-File-Locations)
 - [Code Standards and Guidelines](Code-Standards-and-Guidelines)
+
+### Package Development
 - [Package Types](Package-Types)
 - [Package Manifest](Package-Manifest)
 
