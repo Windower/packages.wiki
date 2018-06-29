@@ -39,7 +39,8 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 
 ❌ Do not modify global state for libraries. `require('library')` should not have any effect other than its return value.
 
-🔹 Exceptions to that are services. Services may require global state to avoid the garbage collector removing data that is shared across packages using the `shared` library. The results of `shared.new` should be global, as should the table containing the data and environment of the shared data server.
+🔹 Exceptions to that are services. 
+> Services may require global state to avoid the garbage collector removing data that is shared across packages using the `shared` library. The results of `shared.new` should be global, as should the table containing the data and environment of the shared data server.
 
 ### Syntactic Salt & Sugar
 ✔️ Do not use functions with literal arguments without parentheses. Use `foo('str')` over `foo 'str'` or any derivations thereof.
