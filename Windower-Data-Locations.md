@@ -1,23 +1,23 @@
 ## Default Paths
 By default, Windower stores various types of data in several locations:
 
-| Data Type | Default Path | Contents |
-| :--- | :--- | :--- |
-| **Settings** <br/> | `%LOCALAPPDATA%\Windower` <br/> | User Profiles: `profiles.xml`<br/>[Lua Packages](Package-Types): `\packages` |
-| **User Data** | `%USERPROFILE%\Saved Games\Windower` | Initialization Script: `\scripts\init.lua` |
-| **Temporary Data** | `%TEMP%\Windower` |  |
+Data Type | Default Path | Contents
+:--- | :--- | :---
+Settings | `%LOCALAPPDATA%\Windower` | User Profiles: `profiles.xml`<br/>[Lua Packages](Package-Types): `\packages`
+User Data | `%USERPROFILE%\Saved Games\Windower` | Initialization Script: `\scripts\init.lua`
+Temporary Data | `%TEMP%\Windower`
 
 ## Configure Paths
 
-#### Per-Profile Configuration
-You change the default file locations on a per-profile basis from the Windower launcher:
+### Per-Profile Configuration
+You can change the data locations on a per-profile basis from the Windower launcher:
 
 1. In the launcher, edit the profile.
 1. Click the **Advanced** tab and enable the override switch for the path.
 1. Specify the desired location.
 
-#### Global Path Configuration
-You can also configure paths globally for all profiles. 
+### Global Path Configuration
+You can also configure data location paths globally for all profiles. 
 
 Create a `paths.xml` file in the same directory as `windower.exe`, with the following contents:
 
@@ -29,7 +29,7 @@ Create a `paths.xml` file in the same directory as `windower.exe`, with the foll
 </paths>
 ```
 
-**Note:** Each path is optional, and may also contain environment variables such as `%WINDOWER`, which is the location of `windower.exe`.
+Note that each path is optional, and an unspecified path reverts to the default location.
 
 > **Example:** Portable installation with default temporary data location
 > ```xml
@@ -38,6 +38,15 @@ Create a `paths.xml` file in the same directory as `windower.exe`, with the foll
 >   <user-path>%WINDOWER%\data</user-path>
 > </paths>
 > ```
+
+### Additional Environment Variables
+
+In addition to the system-default environment variables, the following variables may be used when defining paths:
+
+Variable | Definition
+:--- | :---
+`%WINDOWER%` | Directory that contains `windower.exe`
+`%SAVEDGAMES%` | `%USERPROFILE%\Saved Games`
 
 ## Override Paths
 For development purposes, uou can also override the paths that Windower searches when loading packages. For example, it will load a package from an override path instead of the same package in the default location.
