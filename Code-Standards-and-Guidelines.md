@@ -54,7 +54,7 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 ✔️ Do prefer performance over readability and elegance for libraries and services.
 
 🔹 Addons can approach this as they see fit. 
-> Normally they should prefer readability and concise code, but performance-critical sections may reverse those priorities. Ideally there would be a comfortable middle ground.
+> Normally, addons should prefer readability and concise code, but performance-critical sections may reverse those priorities. Ideally there would be a comfortable middle ground.
 
 ### Code Reuse
 ❌ Do not reimplement similar mechanisms in multiple libraries. 
