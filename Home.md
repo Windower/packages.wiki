@@ -8,7 +8,7 @@ It provides developer-focused background information, and an overview of the API
 Before starting to develop Lua packages for Windower 5, familiarize yourself with the architectural changes and basic operational information:
 
 - [Background and Architecture](Background-and-Architecture) <br/>
-Information about the Windower 5 core design and how it differs from Windower 4.
+Information about the overall Windower 5 design and how it differs from Windower 4.
 
 - [Default File Locations](Default-File-Locations) <br/>
 Details about where Windower 5 stores and looks for various types of data, such as profile data, initialization scripts, and Lua packages.
