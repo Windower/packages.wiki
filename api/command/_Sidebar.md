@@ -7,7 +7,7 @@
 - [command.arg](command.arg)
 
 #### Types
-- [command_object](command-command_object)
+- [command_object](command_object)
 - [argument_object](command-argument_object)
 - [argument_type](command-argument_type)
 
