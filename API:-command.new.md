@@ -14,6 +14,6 @@ The name of the command. Will be used as the command prefix when entering comman
 
 ## Return
 
-### `command_object`: [[command_object|API:-command_object]]
+### `command_object`: [command_object](command_object)
 
 The command object associated with the specified name. Can be used to register functions to specific commands.
