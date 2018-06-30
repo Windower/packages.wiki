@@ -7,7 +7,7 @@
 - [command.arg](command.arg-test)
 
 #### Types
-- [command_object](command_object.test)
+- [command_object](command_object-test)
 
 #### Enumerators
 - [command_source](enums.command_source)
