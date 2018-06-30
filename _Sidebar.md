@@ -9,26 +9,26 @@
 - [Package Manifest](Package-Manifest)
 
 ### Library Reference
-- [[account|API:-account]]
-- [[chat|API:-chat]]
+- [[account]]
+- [chat](chat)
 - [command](command)
-- [[enumerable|API:-enumerable]]
-- [[equipment|API:-equipment]]
-- [[event|API:-event]]
-- [[files|API:-files]]
-- [[ipc|API:-ipc]]
-- [[items|API:-items]]
-- [[lists|API:-lists]]
-- [[memory|API:-memory]]
-- [[pack|API:-pack]]
-- [[packets|API:-packets]]
-- [[player|API:-player]]
-- [[resources|API:-resources]]
-- [[sets|API:-sets]]
-- [[settings|API:-settings]]
-- [[shared|API:-shared]]
+- [[enumerable]]
+- [[equipment]]
+- [[event]]
+- [[files]]
+- [[ipc]]
+- [[items]]
+- [[lists]]
+- [[memory]]
+- [[pack]]
+- [[packets]]
+- [[player]]
+- [[resources]]
+- [[sets]]
+- [[settings]]
+- [[shared]]
 - [status_effects](status_effects)
-- [[ui|API:-ui]]
+- [[ui]]
 
 ### External Libraries
 - [reflect](https://github.com/corsix/ffi-reflect)

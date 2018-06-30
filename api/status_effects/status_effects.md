@@ -3,6 +3,13 @@ This library status_effects provides tables of the status effects active on the 
 ```lua
 local status_effects = require('status_effects')
 ```
+
+The `status_effects` table has the following entries:
+* [status_effects.player](status_effects.player) : Table of the player's status effects
+* [status_effects.party](status_effects.party) : Table of party member status effects
+
+---
+
 #### status_effects.player
 The `status_effects.player` table has the following entries
 ```lua
