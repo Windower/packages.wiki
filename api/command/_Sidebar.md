@@ -10,7 +10,7 @@
 - [[command.core]]
 
 #### Enumerators
-- [[command_source]]
+- [command_source](enums.command_source)
 
-#### Return Objects
+#### Types
 - [[command_object]]
