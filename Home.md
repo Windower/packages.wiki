@@ -2,6 +2,16 @@ This wiki is intended for Windower 5 addon developers.
 
 It provides developer-focused background information, and an overview of the API that developers can use to write addons and to contribute to library/service development.
 
+## Windower 5 Downloads
+
+Stable build
+* There is currently no stable build. This will change after the alpha phase.
+
+Test build
+* [Installer](http://windower.github.io/windower/test/windower.msi)
+* [Zip](http://windower.github.io/windower/test/windower.zip)
+* [Zip (Portable)](http://windower.github.io/windower/test/windower.portable.zip)
+
 ## Getting Started
 Before starting to develop Lua packages for Windower 5, familiarize yourself with the architectural changes and basic operational information:
 
