@@ -1,4 +1,4 @@
-Registers a function to execute for a certain command (or nested sub-commands), given the provided argument descriptors.
+Registers a function to execute for a certain command (or nested sub-commands). The parameters to the specified function will be arguments, as described by the argument descriptors.
 
 ```lua
 local command = require('command')
