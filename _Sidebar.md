@@ -11,7 +11,7 @@
 ### Library Reference
 - [[account|API:-account]]
 - [[chat|API:-chat]]
-- [[command|API:-command]]
+- [command](command)
 - [[enumerable|API:-enumerable]]
 - [[equipment|API:-equipment]]
 - [[event|API:-event]]
