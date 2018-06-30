@@ -6,9 +6,9 @@ local command = require('command')
 local argument_object = command.arg.parse(description)
 ```
 
-### Parameters
+## Parameters
 
-#### `description`: string
+### `description`: string
 
 The description of the argument. This is a string of the following format:
 ```
@@ -34,8 +34,8 @@ Some examples:
                       -- defaults to `'a'` if not provided
 ```
 
-### Return
+## Return
 
-#### `argument_object`: [[argument_object|API:-argument_object]]
+### `argument_object`: [[argument_object|API:-argument_object]]
 
 The argument object parsed from the given description. Can be used when registering functions.
