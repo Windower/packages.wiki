@@ -157,4 +157,4 @@ function command_object:syntax(...names : string) : string
 
 **syntax** *string*
 
-The syntax description. This same string is printed in the help text for any command.
+> The syntax description. This same string is printed in the help text for any command.
