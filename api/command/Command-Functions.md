@@ -1,8 +1,8 @@
 The `command` table provides the following functions:
 
-- [command.input](#command.input)
-- [command.new](#command.new)
-- [command.delete](#command.delete)
+- [command.input](#commandinput)
+- [command.new](#commandnew)
+- [command.delete](#commanddelete)
 
 ## command.input
 Inputs the given command to FFXI's internal command handler.
