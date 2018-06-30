@@ -66,6 +66,13 @@ command.delete(command_object)
 ```
 
 ## command.delete
+Deletes a previously created command, removing all its registered sub-commands and their handlers.
+
+```lua
+local command = require('command')
+
+command.delete(command_object)
+```
 
 ### Parameters
 
