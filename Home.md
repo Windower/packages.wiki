@@ -7,7 +7,7 @@ It provides developer-focused background information, and an overview of the API
 Stable build
 * There is currently no stable build. This will change after the alpha phase.
 
-Test build
+Development build
 * [Installer](http://windower.github.io/windower/test/windower.msi)
 * [Zip](http://windower.github.io/windower/test/windower.zip)
 * [Zip (Portable)](http://windower.github.io/windower/test/windower.portable.zip)
