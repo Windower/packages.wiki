@@ -6,16 +6,16 @@ local command = require('command')
 command.arg.register_type(name, arg_type)
 ```
 
-### Parameters
+## Parameters
 
-#### `name`: string
+### `name`: string
 
 The name under which to register this argument type.
 
-#### `arg_type`: [[argument_type|API:-argument_type]]
+### `arg_type`: [[argument_type|API:-argument_type]]
 
 A table containing the definitions for this type.
 
-### Return
+## Return
 
 This function does not return any values.
