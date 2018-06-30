@@ -1,4 +1,4 @@
-*[Note: This function only differs from [[command_object:register|API:-command_object.register]] in that the function you specify is called with the [[source of the command|API Enums:-command_source]] as the first argument]*
+Registers a function to execute for a certain command (or nested sub-commands) The first parameter to the specified function will be the [[source of the command|API Enums:-command_source]], followed by the other arguments, as described by the argument descriptors.
 
 ```lua
 local command = require('command')
