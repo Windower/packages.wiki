@@ -6,10 +6,12 @@ command.input(command, source)
 
 ### Parameters
 
-`command`: `string`
+#### `command`: `string`
+
 The string to input.
 
-`source`: `string` *default: `user`
+#### `source`: `string` *default: `user`*
+
 Indicates the source of the command. Possible values:
 * `console`
 * `client`
