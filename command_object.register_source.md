@@ -1,4 +1,4 @@
-Registers a function to execute for a certain command (or nested sub-commands) The first parameter to the specified function will be the [[source of the command|API Enums:-command_source]], followed by the other arguments, as described by the argument descriptors.
+Registers a function to execute for a certain command (or nested sub-commands) The first parameter to the specified function will be the [source of the command](enums.command_source), followed by the other arguments, as described by the argument descriptors.
 
 ```lua
 local command = require('command')
@@ -29,7 +29,7 @@ The function to execute. Will be called with the source of the command as the fi
 
 ### `...args`: string or table
 
-Each of the remaining arguments is either an [[argument definition|API:-command_argument_object]] or a string which can be parsed by [[command.arg.parse|API:-command.arg.parse]]. In the latter case, that is exactly what will happen internally and it is meant as a convenience. The following are equivalent:
+Each of the remaining arguments is either an [argument definition](command_argument_object) or a string which can be parsed by [[command.arg.parse|API:-command.arg.parse]]. In the latter case, that is exactly what will happen internally and it is meant as a convenience. The following are equivalent:
 ```lua
 command_object:register_source(fn, arg_string)
 command_object:register_source(fn, command.arg.parse(arg_string))
