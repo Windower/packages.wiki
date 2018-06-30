@@ -3,11 +3,11 @@
 ### Command Library
 
 #### Tables
-- [command](command-test)
-- [command.arg](command.arg-test)
+- [command](command)
+- [command.arg](command.arg)
 
 #### Types
-- [command_object](command_object-test)
+- [command_object](command_object)
 
 #### Enumerators
 - [command_source](enums.command_source)
