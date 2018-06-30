@@ -1,6 +1,6 @@
 ### [Home / Getting Started](home)
 
-### [command](command)
+### [Command Library](command)
 
 #### Functions
 - [[command.input]]
