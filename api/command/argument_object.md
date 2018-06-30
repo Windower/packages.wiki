@@ -22,6 +22,6 @@ Table of options to pass to the `argument.type.check` and `argument.type.generat
 
 `true` if the argument is required, `false` if not.
 
-### `type`: [[argument_type|API:-argument_type]]
+### `type`: [argument_type](argument_type)
 
 The type object representing the argument.
