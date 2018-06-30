@@ -6,7 +6,7 @@ local new_command = command.new(name)
 
 ### Parameters
 
-#### `name`: `string`
+#### `name`: string
 
 The name of the command. Will be used as the command prefix when entering commands, e.g. when using `test` as the name, the command can be triggered by typing `/test ...` into the console or chat log.
 
