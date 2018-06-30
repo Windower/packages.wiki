@@ -9,12 +9,12 @@ local arg = command.arg
 The `arg` table has the following entries:
 * [command.arg.register](#commandargregister) : Registers a new argument
 * [command.arg.register_type](#commandargregister_type) : Registers a new argument type
-* [command.arg.parse](#commandargparse) : Returns an [argument descriptor](argument_object) parsed from a string
+* [command.arg.parse](#commandargparse) : Returns an [argument descriptor](command-argument_object) parsed from a string
 
 ---
 
 ## command.arg.register
-Stores an [argument object](argument_object), which can then be used when [registering functions](command_object.register).
+Stores an [argument object](command-argument_object), which can then be used when [registering functions](command_object#command_objectregister).
 
 ### Definition
 
@@ -28,9 +28,9 @@ function command.arg.register(name : string, argument : argument_object or strin
 
 > The name under which to store the argument object.
 
-**argument** *[argument_object](argument_object)* or *string*
+**argument** *[argument_object](command-argument_object)* or *string*
 
-> This parameter is either an [argument descriptor](argument_object) or a string which can be parsed by [command.arg.parse](#commandargparse). In the latter case, that is exactly what will happen internally and it is meant as a convenience. The following are equivalent:
+> This parameter is either an [argument descriptor](command-argument_object) or a string which can be parsed by [command.arg.parse](#commandargparse). In the latter case, that is exactly what will happen internally and it is meant as a convenience. The following are equivalent:
 > ```lua
 > command.arg.register(name, arg_string)
 > command.arg.register(name, command.arg.parse(arg_string))
@@ -43,7 +43,7 @@ This function does not return any values.
 <br/><br/>
 
 ## command.arg.register_type
-Registers a new argument type to use with [[command.arg.parse|command.arg.parse]], and by extension when registering arguments or commands.
+Registers a new argument type to use with [command.arg.parse](#commandargparse), and by extension when registering arguments or commands.
 
 ### Definition
 
@@ -57,7 +57,7 @@ function command.arg.register_type(name : string, arg_type : argument_type)
 
 > The name under which to register this argument type.
 
-**arg_type** *[argument_type](argument_type)*
+**arg_type** *[argument_type](command-argument_type)*
 
 >A table containing the definitions for this type.
 
@@ -68,7 +68,7 @@ This function does not return any values.
 <br/><br/>
 
 ## command.arg.parse
-Creates a new [argument object](argument_object), which can then be used when [registering functions](command_object.register).
+Creates a new [argument object](command-argument_object), which can then be used when [registering functions](command_object#command_objectregister).
 
 ### Definition
 
@@ -106,6 +106,6 @@ function command.arg.parse(description : string) : argument_object
 
 ### Return
 
-**argument_object** *[argument_object](argument_object)*
+**argument_object** *[argument_object](command-argument_object)*
 
 The argument object parsed from the given description. Can be used when registering functions.
