@@ -1,6 +1,6 @@
 ### [Home / Getting Started](home)
 
-### [Command Library](command)
+### Command Library
 
 #### Tables
 - [command](command-test)
