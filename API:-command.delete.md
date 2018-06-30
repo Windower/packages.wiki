@@ -6,12 +6,12 @@ local command = require('command')
 command.delete(command_object)
 ```
 
-### Parameters
+## Parameters
 
-#### `command_object`: [[command_object|API:-command_object]]
+### `command_object`: [[command_object|API:-command_object]]
 
 The command object which was previously returned by [[command.new|API:-command.new]].
 
-### Return
+## Return
 
 This function does not return any values.
