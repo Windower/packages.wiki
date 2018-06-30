@@ -59,7 +59,7 @@ This function does not return any values.
 
 ## command_object:register_source
 
-Registers a function to execute for a certain command (or nested sub-commands) The first parameter to the specified function will be the [source of the command](enums.command_source), followed by the other arguments, as described by the argument descriptors.
+Registers a function to execute for a certain command (or nested sub-commands). The first parameter to the specified function will be the [source of the command](enums.command_source), followed by the other arguments, as described by the argument descriptors.
 
 ### Definition
 
