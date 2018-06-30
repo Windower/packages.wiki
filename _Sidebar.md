@@ -2,6 +2,7 @@
 - [Background and Architecture](Background-and-Architecture)
 - [Windower Data Locations](Windower-Data-Locations)
 - [Code Standards and Guidelines](Code-Standards-and-Guidelines)
+- [Addon Development](Addon-Development)
 
 ### Package Development
 - [Package Types](Package-Types)
