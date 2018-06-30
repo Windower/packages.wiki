@@ -1,3 +1,5 @@
+Creates a new command object, which can then be used to register functions to execute based on given sub-commands.
+
 ```lua
 local command = require('command')
 
