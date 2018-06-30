@@ -10,7 +10,7 @@ command_object:register_source(...names, fn, ...args)
 
 ### Parameters
 
-#### `...names`: string *[optional]*
+#### `...names`: string
 
 Sub-command names. If you want to register just to the root `name` then leave these parameters out:
 ```lua
