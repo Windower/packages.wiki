@@ -11,6 +11,8 @@ The `arg` table has the following entries:
 * [command.arg.register_type](#commandargregister_type) : Registers a new argument type
 * [command.arg.parse](#commandargparse) : Returns an [argument descriptor](argument_object) parsed from a string
 
+---
+
 ## command.arg.register
 Stores an [argument object](argument_object), which can then be used when [registering functions](command_object.register).
 
