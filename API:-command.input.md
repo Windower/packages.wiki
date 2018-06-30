@@ -1,4 +1,4 @@
-Creates a new command object, which can then be used to register functions to execute based on given sub-commands.
+Inputs the given command to FFXI's internal command handler.
 
 ```lua
 local command = require('command')
