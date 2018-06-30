@@ -27,7 +27,7 @@
 - [[sets|API:-sets]]
 - [[settings|API:-settings]]
 - [[shared|API:-shared]]
-- [[status_effects|API:-status_effects]]
+- [status_effects](status_effects)
 - [[ui|API:-ui]]
 
 ### External Libraries
