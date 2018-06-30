@@ -11,7 +11,7 @@ The `arg` table has the following entries:
 * [command.arg.register_type](#commandargregister_type) : Registers a new argument type
 * [command.arg.parse](#commandargparse) : Returns an [argument descriptor](argument_object) parsed from a string
 
-# command.arg.register
+## command.arg.register
 Stores an [argument object](argument_object), which can then be used when [registering functions](command_object.register).
 
 ```lua
@@ -38,7 +38,7 @@ command.arg.register(name, command.arg.parse(arg_string))
 
 This function does not return any values.
 
-# command.arg.register_type
+## command.arg.register_type
 Registers a new argument type to use with [[command.arg.parse|command.arg.parse]], and by extension when registering arguments or commands.
 
 ```lua
@@ -61,7 +61,7 @@ A table containing the definitions for this type.
 
 This function does not return any values.
 
-# command.arg.parse
+## command.arg.parse
 Creates a new [argument object](argument_object), which can then be used when [registering functions](command_object.register).
 
 ```lua
