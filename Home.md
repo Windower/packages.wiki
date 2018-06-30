@@ -13,3 +13,6 @@ Details about where Windower 5 stores and looks for various types of data, such 
 
 - [Code Standards and Guidelines](Code-Standards-and-Guidelines) <br/>
 For packages submitted to this official package repository, please try to adhere to the general standards and guidelines. In general, these are mandatory for libraries and services, and recommended for addons.
+
+- [Addon Development](Addon-Development) <br/>
+To start developing addons for Windower 5 follow this guide. It explains how to set up a new addon and how to load it in-game. It is highly recommended to read the previous pages before starting this guide.
