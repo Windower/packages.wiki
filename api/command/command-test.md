@@ -11,7 +11,7 @@ The `command` table has the following entries:
 * [command.arg](command.arg-test) : A collection of functions for treating command arguments
 * [command.core](command.core) : The low level command library
 
-# command.input
+## command.input
 Inputs the given command to FFXI's internal command handler.
 
 ```lua
@@ -34,7 +34,7 @@ Indicates the source of the command.
 
 This function does not return any values.
 
-# command.new
+## command.new
 Creates a new command object, which can then be used to register functions to execute based on given sub-commands.
 
 ```lua
@@ -63,7 +63,7 @@ local command = require('command')
 command.delete(command_object)
 ```
 
-# command.delete
+## command.delete
 
 ### Parameters
 
