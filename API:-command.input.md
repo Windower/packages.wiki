@@ -10,18 +10,9 @@ command.input(command, source)
 
 The string to input.
 
-#### `source`: string *[default: `user`]*
+#### `source`: [[command_source|API Enums:-command_source]] *[default: `user`]*
 
-Indicates the source of the command. Possible values:
-* `console`
-* `client`
-* `user`
-* `macro`
-* `sub_target`
-* `sub_target_pc`
-* `sub_target_npc`
-* `sub_target_party`
-* `sub_target_alliance`
+Indicates the source of the command.
 
 ### Return
 
