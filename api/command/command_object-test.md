@@ -7,10 +7,10 @@ local command_object = command.new(name)
 Command objects are proxies to register and unregister commands related to a base string.
 
 A command object contains the following functions:
-* [command_object:register](#command_objectregister) Registers a function to execute on a certain command
-* [command_object:register_source](#command_objectregister_source) Registers a function to execute on a certain command, provided with a source argument
-* [command_object:unregister](#command_objectunregister) Removes a function from the command registry
-* [command_object:syntax](#command_objectsyntax) Returns a syntax string for a specific command or group of commands
+* [command_object:register](#command_objectregister) <br/> Registers a function to execute on a certain command
+* [command_object:register_source](#command_objectregister_source) <br/> Registers a function to execute on a certain command, provided with a source argument
+* [command_object:unregister](#command_objectunregister) <br/> Removes a function from the command registry
+* [command_object:syntax](#command_objectsyntax) <br/> Returns a syntax string for a specific command or group of commands
 
 ---
 
