@@ -1,3 +1,5 @@
+Generates a syntax description for the provided sub-command or all further nested sub-commands.
+
 ```lua
 local command = require('command')
 
@@ -5,8 +7,6 @@ local command_object = command.new(name)
 
 local syntax = command_object:syntax(...names)
 ```
-
-Generates a syntax description for the provided sub-command or all further nested sub-commands.
 
 ### Parameters
 
