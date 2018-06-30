@@ -8,9 +8,9 @@ command.delete(command_object)
 
 ## Parameters
 
-### `command_object`: [[command_object|API:-command_object]]
+### `command_object`: [command_object](command_object)
 
-The command object which was previously returned by [[command.new|API:-command.new]].
+The command object which was previously returned by [command.new](command.new).
 
 ## Return
 
