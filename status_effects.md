@@ -1,4 +1,3 @@
-## status_effects
 This library status_effects provides tables of the status effects active on the player and party members.
 
 ```lua
