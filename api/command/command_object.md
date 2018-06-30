@@ -43,9 +43,9 @@ function command_object:register(...names : string, fn : function, ...args : arg
 
 > The function to execute. Will be called with the parameters as specified by the following argument descriptors.
 
-**...args** *[argument_object](argument_object)* or *string*
+**...args** *[argument_object](command-argument_object)* or *string*
 
-> Each of the remaining arguments is either an [argument descriptor](argument_object) or a string which can be parsed by [command.arg.parse](command.arg.parse). In the latter case, that is exactly what will happen internally and it is meant as a convenience. The following are equivalent:
+> Each of the remaining arguments is either an [argument descriptor](command-argument_object) or a string which can be parsed by [command.arg.parse](command.arg#commandargparse). In the latter case, that is exactly what will happen internally and it is meant as a convenience. The following are equivalent:
 > ```lua
 > command_object:register(fn, arg_string)
 > command_object:register(fn, command.arg.parse(arg_string))
@@ -59,7 +59,7 @@ This function does not return any values.
 
 ## command_object:register_source
 
-Registers a function to execute for a certain command (or nested sub-commands). The first parameter to the specified function will be the [source of the command](enums.command_source), followed by the other arguments, as described by the argument descriptors.
+Registers a function to execute for a certain command (or nested sub-commands). The first parameter to the specified function will be the [source of the command](command_source), followed by the other arguments, as described by the argument descriptors.
 
 ### Definition
 
@@ -88,7 +88,7 @@ function command_object:register_source(...names : string, fn : function, ...arg
 
 **...args** *string* or *table*
 
-> Each of the remaining arguments is either an [argument definition](command_argument_object) or a string which can be parsed by [command.arg.parse](command.arg.parse). In the latter case, that is exactly what will happen internally and it is meant as a convenience. The following are equivalent:
+> Each of the remaining arguments is either an [argument definition](command-argument_object) or a string which can be parsed by [command.arg.parse](command.arg#commandargparse). In the latter case, that is exactly what will happen internally and it is meant as a convenience. The following are equivalent:
 > ```lua
 > command_object:register_source(fn, arg_string)
 > command_object:register_source(fn, command.arg.parse(arg_string))
@@ -102,7 +102,7 @@ This function does not return any values.
 
 ## command_object:unregister
 
-Unregisters a previously registered function by the given sub-command, if any. If omitted, the root command will be unregistered, but this will not remove the core handler. To completely remove a command, call [command.delete(command_object)](command.delete).
+Unregisters a previously registered function by the given sub-command, if any. If omitted, the root command will be unregistered, but this will not remove the core handler. To completely remove a command, call [command.delete(command_object)](command#command.delete).
 
 ### Definition
 ```ts
