@@ -1,9 +1,5 @@
 ### [Home / Getting Started](home)
 
-### Package Development
-
-### Library Reference
-
 ### [command](command)
 
 #### Functions
@@ -18,7 +14,3 @@
 
 #### Return Objects
 - [[command_object]]
-
-### External Libraries
-
-### External References
