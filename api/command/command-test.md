@@ -16,6 +16,12 @@ The `command` table has the following entries:
 ## command.input
 Inputs the given command to FFXI's internal command handler.
 
+### Definition
+```typescript
+function command.input(command : string, source : command_source)
+```
+
+### Usage
 ```lua
 local command = require('command')
 
@@ -24,13 +30,13 @@ command.input(command, source)
 
 ### Parameters
 
-#### `command`: string
+`command`: string
 
-The string to input.
+> The string to input.
 
-#### `source`: [command_source](enums.command_source) *[default: `user`]*
+`source`: [command_source](enums.command_source) *[default: `user`]*
 
-Indicates the source of the command.
+> Indicates the source of the command.
 
 ### Return
 
