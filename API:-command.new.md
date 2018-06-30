@@ -1,0 +1,17 @@
+```lua
+local command = require('command')
+
+local new_command = command.new(name)
+```
+
+### Parameters
+
+#### `name`: `string`
+
+The name of the command. Will be used as the command prefix when entering commands, e.g. when using `test` as the name, the command can be triggered by typing `/test ...` into the console or chat log.
+
+### Return
+
+#### `new_command`: [[command|API:-command-object]]
+
+The command object associated with the specified name. Can be used to register functions to specific commands.
