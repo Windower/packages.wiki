@@ -1,3 +1,5 @@
+Unregisters a previously registered function by the given sub-command, if any. If omitted, the root command will be unregistered, but this will not remove the core handler. To completely remove a command, call [[command.delete(command_object)|API:-command.delete]].
+
 ```lua
 local command = require('command')
 
