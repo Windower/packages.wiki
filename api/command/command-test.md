@@ -17,15 +17,8 @@ The `command` table has the following entries:
 Inputs the given command to FFXI's internal command handler.
 
 ### Definition
-```typescript
+```ts
 function command.input(command : string, source : command_source = 'user')
-```
-
-### Usage
-```lua
-local command = require('command')
-
-command.input(command, source)
 ```
 
 ### Parameters
@@ -42,49 +35,42 @@ command.input(command, source)
 
 This function does not return any values.
 
+<br/><br/>
+
 ## command.new
 Creates a new command object, which can then be used to register functions to execute based on given sub-commands.
 
-```lua
-local command = require('command')
-
-local command_object = command.new(name)
+### Definition
+```ts
+function command.new(name : string) : command_object
 ```
 
 ### Parameters
 
-#### `name`: string
+`name`: string
 
-The name of the command. Will be used as the command prefix when entering commands, e.g. when using `test` as the name, the command can be triggered by typing `/test ...` into the console or chat log.
+> The name of the command. Will be used as the command prefix when entering commands, e.g. when using `test` as the name, the command can be triggered by typing `/test ...` into the console or chat log.
 
 ### Return
 
-#### `command_object`: [command_object](command_object)
+`command_object`: [command_object](command_object)
 
-The command object associated with the specified name. Can be used to register functions to specific commands.
+> The command object associated with the specified name. Can be used to register functions to specific commands.
 
-Deletes a previously created command, removing all its registered sub-commands and their handlers.
-
-```lua
-local command = require('command')
-
-command.delete(command_object)
-```
+<br/><br/>
 
 ## command.delete
 Deletes a previously created command, removing all its registered sub-commands and their handlers.
 
-```lua
-local command = require('command')
-
-command.delete(command_object)
+```ts
+function command.delete(command_object : command_object)
 ```
 
 ### Parameters
 
-#### `command_object`: [command_object](command_object)
+`command_object`: [command_object](command_object)
 
-The command object which was previously returned by [command.new](command.new).
+> The command object which was previously returned by [command.new](command.new).
 
 ### Return
 
