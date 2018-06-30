@@ -8,9 +8,9 @@ local command_object = command.new(name)
 command_object:register(...names, fn, ...args)
 ```
 
-### Parameters
+## Parameters
 
-#### `...names`: string
+### `...names`: string
 
 Sub-command names. If you want to unregister just the root `name` then leave these parameters out:
 ```lua
@@ -23,6 +23,6 @@ command_object:unregister('abc')
 command_object:unregister('def')
 ```
 
-### Return
+## Return
 
 This function does not return any values.
