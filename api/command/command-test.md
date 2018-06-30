@@ -18,7 +18,7 @@ Inputs the given command to FFXI's internal command handler.
 
 ### Definition
 ```typescript
-function command.input(command : string, source : command_source)
+function command.input(command : string, source : command_source = 'user')
 ```
 
 ### Usage
