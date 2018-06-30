@@ -11,6 +11,8 @@ The `command` table has the following entries:
 * [command.arg](command.arg-test) : A collection of functions for treating command arguments
 * [command.core](command.core) : The low level command library
 
+---
+
 ## command.input
 Inputs the given command to FFXI's internal command handler.
 
