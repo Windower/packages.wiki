@@ -12,7 +12,7 @@ command.input(command, source)
 
 The string to input.
 
-### `source`: [[command_source|API Enums:-command_source]] *[default: `user`]*
+### `source`: [[command_source|enums.command_source]] *[default: `user`]*
 
 Indicates the source of the command.
 
