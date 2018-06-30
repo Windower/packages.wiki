@@ -8,8 +8,8 @@ The `command` table has the following entries:
 * [command.input](#commandinput) : Inputs a command to the FFXI chat log
 * [command.new](#commandnew) : Creates a new base command
 * [command.delete](#commanddelete) : Deletes a previously created command
-* [command.arg](command.arg-test) : A collection of functions for treating command arguments
-* [command.core](command.core) : The low level command library
+* [command.arg](command.arg) : A collection of functions for treating command arguments
+* [[command.core]] : The low level command library
 
 ---
 
