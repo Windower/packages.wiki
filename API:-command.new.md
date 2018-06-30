@@ -1,7 +1,7 @@
 ```lua
 local command = require('command')
 
-local new_command = command.new(name)
+local command_object = command.new(name)
 ```
 
 ### Parameters
@@ -12,6 +12,6 @@ The name of the command. Will be used as the command prefix when entering comman
 
 ### Return
 
-#### `new_command`: [[command_object|API:-command_object]]
+#### `command_object`: [[command_object|API:-command_object]]
 
 The command object associated with the specified name. Can be used to register functions to specific commands.
