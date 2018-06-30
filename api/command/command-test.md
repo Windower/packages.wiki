@@ -1,10 +1,17 @@
-The `command` table provides the following functions:
+This library handles command registration for use from within the FFXI chat log or the Windower console.
 
-- [command.input](#commandinput)
-- [command.new](#commandnew)
-- [command.delete](#commanddelete)
+```lua
+local command = require('command')
+```
 
-## command.input
+The `command` table has the following entries:
+* [command.input](#commandinput) : Inputs a command to the FFXI chat log
+* [command.new](#commandnew) : Creates a new base command
+* [command.delete](#commanddelete) : Deletes a previously created command
+* [command.arg](command.arg-test) : A collection of functions for treating command arguments
+* [command.core](command.core) : The low level command library
+
+# command.input
 Inputs the given command to FFXI's internal command handler.
 
 ```lua
@@ -27,7 +34,7 @@ Indicates the source of the command.
 
 This function does not return any values.
 
-## command.new
+# command.new
 Creates a new command object, which can then be used to register functions to execute based on given sub-commands.
 
 ```lua
@@ -56,7 +63,7 @@ local command = require('command')
 command.delete(command_object)
 ```
 
-## command.delete
+# command.delete
 
 ### Parameters
 
