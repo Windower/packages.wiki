@@ -47,7 +47,8 @@ function ui.display(fn : function)
 
 > A function that contains UI widget calls and other supporting logic.
 > 
-> **Note:** All code included in this function is called on every frame render operation. Consider the performance impact and move logic that does not really need to run that frequently outside the `ui.display` function.
+> **Note:** <br/>
+> All code included in this function is called on every frame render operation. Consider the performance impact and move logic that does not really need to run that frequently outside the `ui.display` function.
 
 ### Return
 This function does not return any values.
@@ -85,7 +86,7 @@ function ui.window(id : string, state : window_state, fn : function) : window_st
 <br/><br/>
 
 ## ui.location
-Specifies the position of the next widget to be rendered.
+Explicitly specifies the position of the next widget to be rendered.
 
 > **Note:** For widgets inside [ui.display](#uidisplay), the position is relative to the full game window. For widgets inside a [UI window](#uiwindow), the position is relative to the extents of the window.
 
@@ -129,6 +130,7 @@ This function does not return any values.
 <br/><br/>
 
 ## ui.space
+Inserts a blank space before the next widget to be rendered.
 
 ### Definition
 ```ts
@@ -144,6 +146,7 @@ This function does not return any values.
 <br/><br/>
 
 ## ui.indent
+Indents the next widget to be rendered.
 
 ### Definition
 ```ts
@@ -159,6 +162,7 @@ This function does not return any values.
 <br/><br/>
 
 ## ui.unindent
+Unindents the next widget to be rendered.
 
 ### Definition
 ```ts
