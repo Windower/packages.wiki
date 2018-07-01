@@ -209,25 +209,65 @@ function ui.button(id : string, text : string, checked : boolean = false, enable
 ### Return
 
 **pressed** *boolean*
-> The state of the button: **true** for pressed, **false** for not pressed.
+> Returns the state of the button: **true** for pressed, **false** for not pressed.
 
 <br/><br/>
 
 ## ui.check
+Renders a three-state checkbox widget.
 
 ### Definition
+```ts
+function ui.check(id : string, checked : boolean = nil, enabled : boolean = true) : boolean
+```
+
 ### Parameters
+
+**id** *string*
+> Unique identifier for the widget.
+
+**checked** *boolean*
+> Specifies the current state of the checkbox:
+> - **true** : The box is checked.
+> - **false** : The box is unchecked.
+> - **nil** : The box is indeterminate.
+
+**enabled** *boolean*
+> Specifies whether the checkbox is enabled and can be toggled.
+
 ### Return
-This function does not return any values.
+
+**checked** *boolean*
+> The current state of the checkbox:
+> - **true** : The box is checked.
+> - **false** : The box is unchecked.
+> - **nil** : The box is indeterminate.
 
 <br/><br/>
 
 ## ui.color_picker
+Renders a graphical color picker widget.
 
 ### Definition
+```ts
+function ui.color_picker(id : string, color : color_value, enabled : boolean = true) : color_value
+```
+
 ### Parameters
+
+**id** *string*
+> Unique identifier for the widget.
+
+**color** *[color_value](ui.color)*
+> The integer value of the color currently selected in the color picker.
+
+**enabled** *boolean*
+> Specifies whether the color picker is enabled and can be manipulated.
+
 ### Return
-This function does not return any values.
+
+**color** *[color_value](ui.color)*
+> The integer value of the color currently selected in the color picker.
 
 <br/><br/>
 
@@ -245,7 +285,7 @@ Renders an image from a source file.
 
 ### Definition
 ```ts
-function ui.image(path : string, color : ui_color = 'white')
+function ui.image(path : string, color : color_value = 'white')
 ```
 
 ### Parameters
@@ -253,7 +293,7 @@ function ui.image(path : string, color : ui_color = 'white')
 **path** *string*
 > The absolute path to the source image file.
 
-**color** *[ui_color](ui.color)*
+**color** *[color_value](ui.color)*
 > The color to overlay on the rendered image.
 
 ### Return
@@ -266,14 +306,14 @@ Renders a progress bar widget.
 
 ### Definition
 ```ts
-function ui.progress(value : number, color : ui_color = 'accent')
+function ui.progress(value : number, color : color_value = 'accent')
 ```
 
 ### Parameters
 **value** *number*
 > Fractional number representing the percentage of the progress bar that is filled.
 
-**color** *[ui_color](ui.color)*
+**color** *[color_value](ui.color)*
 > The color used to fill the progress bar.
 
 ### Return
@@ -304,7 +344,7 @@ Renders a widget containing [optionally-formatted](ui-text-formatting) text.
 
 ### Definition
 ```ts
-function ui.text(text : string, color : ui_color = 'white')
+function ui.text(text : string, color : color_value = 'white')
 ```
 
 ### Parameters
