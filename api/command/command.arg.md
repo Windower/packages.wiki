@@ -108,4 +108,4 @@ function command.arg.parse(description : string) : argument_object
 
 **argument_object** *[argument_object](command-argument_object)*
 
-The argument object parsed from the given description. Can be used when registering functions.
+> The argument object parsed from the given description. Can be used when registering functions.
