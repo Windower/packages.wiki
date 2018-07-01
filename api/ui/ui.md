@@ -28,7 +28,7 @@ The `ui` table has the following entries:
 
 **[Tables](#tables)**
 - [ui.color](ui.color) : A collection of color-related helper functions and named color constants.
-- [ui.draw](ui.draw)
+- [ui.draw](ui.draw) : A collection of functions for drawing basic graphical primitives.
 ---
 
 # General Functions
