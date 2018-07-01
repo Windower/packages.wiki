@@ -1,4 +1,4 @@
-Description of what the table is for.
+The user interface library renders widgets over the game window using an immediate-mode GUI.
 
 ```lua
 local ui = require('ui')
@@ -64,6 +64,25 @@ function libname.tablename.entry1(param1 : type1, param2 : type2 = 'default_valu
 <br/><br/>
 
 ## ui.window
+Renders a graphical window that contains other widgets and is configured with based on optional configuration parameters defined in the state table.
+
+### Definition
+```ts
+function ui.window(id : string, state : window_state, fn : function) : window_state, boolean
+```
+
+### Parameters
+
+**id** *string*
+> Unique string identifier for the window.
+
+**state** *[window_state](ui-window_state)*
+> A table containing the configuration state of the window.
+
+**fn** *function*
+> The function that defines the UI widgets drawn within the window.
+>
+> **Note:** Widgets created inside a window are positioned relative to the extents of the window, not the entire game screen as with widgets created directly inside the [ui.display](#uidisplay) function.
 
 <br/><br/>
 
