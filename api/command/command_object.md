@@ -14,6 +14,8 @@ A command object contains the following functions:
 
 ---
 
+<br/>
+
 ## command_object:register
 
 Registers a function to execute for a certain command (or nested sub-commands). The parameters to the specified function will be arguments, as described by the argument descriptors.
