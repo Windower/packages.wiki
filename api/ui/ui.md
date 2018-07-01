@@ -48,7 +48,7 @@ function ui.display(fn : function)
 > A function that contains UI widget calls and other supporting logic.
 > 
 > **Note:** Performance Considerations<br/>
-> All code included in this function is called on every frame render operation. Consider the performance impact and move logic that does not really need to run that frequently outside the `ui.display` function.
+> All code included in this function is called every time a frame is rendered. Consider the performance impact and move logic that does not really need to run that frequently outside the `ui.display` function.
 
 ### Return
 This function does not return any values.
@@ -90,7 +90,7 @@ function ui.window(id : string, state : window_state, fn : function) : window_st
 Explicitly specifies the position of the next widget to be rendered.
 
 > **Note:** Relative Positioning<br/>
-> For widgets defined inside the main [ui.display](#uidisplay) function, the position set by `ui.location` is relative to the full game window. For widgets inside a [window](#uiwindow), the position is relative to the extents of the window.
+> For widgets defined inside the main [ui.display](#uidisplay) function, the position set by this function is relative to the full game window. For widgets inside a [window](#uiwindow), the position is relative to the extents of the window.
 
 ### Definition
 ```ts
