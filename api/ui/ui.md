@@ -7,24 +7,24 @@ local ui = require('ui')
 The `ui` table has the following entries:
 
 **[General Functions](#general-functions)**
-- [ui.display](#uidisplay)
-- [ui.window](#uiwindow)
-- [ui.location](#uilocation)
-- [ui.size](#uisize)
-- [ui.space](#uispace)
-- [ui.indent](#uiindent)
-- [ui.unindent](#uiunindent)
+- [ui.display](#uidisplay) : Registers a function with the immediate-mode GUI
+- [ui.window](#uiwindow) : Renders a window widget that contains other widgets
+- [ui.location](#uilocation) : Sets the position of the next widget
+- [ui.size](#uisize) : Sets the size of the next widget
+- [ui.space](#uispace) : Inserts a blank space before the next widget
+- [ui.indent](#uiindent) : Indents the next widget
+- [ui.unindent](#uiunindent) : Unindents the next widget
 
 **[Widget Functions](#widget-functions)**
-- [ui.button](#uibutton)
-- [ui.check](#uicheck)
-- [ui.color_picker](#uicolor_picker)
-- [ui.edit](#uiedit)
-- [ui.image](#uiimage)
-- [ui.progress](#uiprogress)
-- [ui.radio](#uiradio)
-- [ui.slider](#uislider)
-- [ui.text](#uitext)
+- [ui.button](#uibutton) : Renders a button
+- [ui.check](#uicheck) : Renders a three-state checkbox
+- [ui.color_picker](#uicolor_picker) : Renders an interactive color picker
+- [ui.edit](#uiedit) : Renders an interactive edit box
+- [ui.image](#uiimage) : Renders a graphical image
+- [ui.progress](#uiprogress) : Renders a progress bar
+- [ui.radio](#uiradio) : Renders a radio button
+- [ui.slider](#uislider) : Renders an interactive slider
+- [ui.text](#uitext) : Renders optionally-formatted text
 
 **[Tables](#tables)**
 - [ui.color](ui.color)
