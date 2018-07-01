@@ -64,7 +64,7 @@ function libname.tablename.entry1(param1 : type1, param2 : type2 = 'default_valu
 <br/><br/>
 
 ## ui.window
-Renders a graphical window that contains other widgets and is configured with based on optional configuration parameters defined in the state table.
+Renders a graphical window that contains other widgets and is configured based on optional configuration parameters defined in the state table.
 
 ### Definition
 ```ts
