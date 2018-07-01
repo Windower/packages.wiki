@@ -7,21 +7,24 @@
 - [ui.color](ui.color)
 - [ui.draw](ui.draw)
 
-#### Functions
+#### General Functions
 
-- [ui.radio](ui#uiradio)
-- [ui.slider](ui#uislider)
-- [ui.image](ui#uiimage)
-- [ui.edit](ui#uiedit)
+- [ui.display](ui#uidisplay)
+- [ui.window](ui#uiwindow)
 - [ui.location](ui#uilocation)
-- [ui.space](ui#uispace)
-- [ui.check](ui#uicheck)
 - [ui.size](ui#uisize)
+- [ui.space](ui#uispace)
 - [ui.unindent](ui#uiunindent)
 - [ui.indent](ui#uiindent)
-- [ui.window](ui#uiwindow)
-- [ui.color_picker](ui#uicolorpicker)
-- [ui.progress](ui#uiprogress)
-- [ui.text](ui#uitext)
-- [ui.display](ui#uidisplay)
+
+#### Widget Functions
+
 - [ui.button](ui#uibutton)
+- [ui.check](ui#uicheck)
+- [ui.color_picker](ui#uicolor_picker)
+- [ui.edit](ui#uiedit)
+- [ui.image](ui#uiimage)
+- [ui.progress](ui#uiprogress)
+- [ui.radio](ui#uiradio)
+- [ui.slider](ui#uislider)
+- [ui.text](ui#uitext)

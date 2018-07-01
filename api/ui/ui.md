@@ -6,7 +6,7 @@ local ui = require('ui')
 
 The `ui` table has the following entries:
 
-**[General Functions](#generalfunctions)**
+**[General Functions](#general-functions)**
 - [ui.display](#uidisplay)
 - [ui.window](#uiwindow)
 - [ui.location](#uilocation)
@@ -15,10 +15,10 @@ The `ui` table has the following entries:
 - [ui.unindent](#uiunindent)
 - [ui.indent](#uiindent)
 
-**[Widget Functions](#widgetfunctions)**
+**[Widget Functions](#widget-functions)**
 - [ui.button](#uibutton)
 - [ui.check](#uicheck)
-- [ui.color_picker](#uicolorpicker)
+- [ui.color_picker](#uicolor_picker)
 - [ui.edit](#uiedit)
 - [ui.image](#uiimage)
 - [ui.progress](#uiprogress)
@@ -32,6 +32,7 @@ The `ui` table has the following entries:
 ---
 
 # General Functions
+
 ## ui.display
 
 ### Definition
