@@ -3,6 +3,7 @@
 - [Windower Data Locations](Windower-Data-Locations)
 - [Code Standards and Guidelines](Code-Standards-and-Guidelines)
 - [Addon Development](Addon-Development)
+- [Windower Commands](Windower-Commands)
 
 ### Package Development
 - [Package Types](Package-Types)
