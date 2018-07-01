@@ -26,3 +26,6 @@ For packages submitted to this official package repository, please try to adhere
 
 - [Addon Development](Addon-Development) <br/>
 To start developing addons for Windower 5 follow this guide. It explains how to set up a new addon and how to load it in-game. It is highly recommended to read the previous pages before starting this guide.
+
+- [Windower Commands](Windower-Commands) <br/>
+Commonly-used commands for package management, script execution, and so on.
