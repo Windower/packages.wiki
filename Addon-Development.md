@@ -154,7 +154,7 @@ ui.display(function()
     for key, info in pairs(options) do
         if info.show then
             ui.location(info.x, info.y)
-            ui.text(tostring(player[key]) or '-')
+            ui.text(tostring(player[key] or '-'))
         end
     end
 end)
@@ -170,14 +170,14 @@ local test_command = command.new('test')
 
 Now we have configured the `/test` command, but we don't have any handlers registered yet. Windower 5 supports a number of convenience functions for argument checking, so we can save a lot of boilerplate compared to Windower 4:
 ```lua
-test_command:register(handler, '<field:string>', '<visibility:one_of(show,hide)>', '[x:number]', '[y:number]')
+test_command:register(handle_field, '<field:string>', '<visibility:one_of(show,hide)>', '[x:number]', '[y:number]')
 ```
 
-This line defines the function to call (`handler`, which we haven't implemented yet) as well as the number and format of the arguments. The first argument is required (indicated by the `<>`) and of `string` type. The second argument is also required and one of `show` or `hide`. The third and fourth arguments are both optional (denoted by `[]`) and of numeric type.
+This line defines the function to call (`handle_field`, which we haven't implemented yet) as well as the number and format of the arguments. The first argument is required (indicated by the `<>`) and of `string` type. The second argument is also required and one of `show` or `hide`. The third and fourth arguments are both optional (denoted by `[]`) and of numeric type.
 
 So that helps us define the handler:
 ```lua
-local handler = function(field, visibility, x, y)
+local handle_field = function(field, visibility, x, y)
     local info = options[field]
     info.show = visibility == 'show'
     if x and y then
@@ -189,7 +189,7 @@ end
 
 And that's it! Well, almost... if we enter the last command of the ones we mentioned above it would error, because `hp_percent` is not a known value. To fix that we can simply create it when it's accessed:
 ```lua
-local handler = function(field, visibility, x, y)
+local handle_field = function(field, visibility, x, y)
     local info = options[field]
     if not info then
         info = { x = 0, y = 0} -- set default positions because these are optional and may be nil
@@ -225,7 +225,7 @@ local options = settings.load(defaults) -- This loads character-specific setting
 
 And with this the settings are persisted to file. But we need to manually save after each write:
 ```lua
-local handler = function(field, visibility, x, y)
+local handle_field = function(field, visibility, x, y)
     local info = options[field]
     if not info then
         info = { x = 0, y = 0} -- set default positions because these are optional and may be nil
@@ -264,14 +264,7 @@ local defaults = {
 
 local options = settings.load(defaults) -- This loads character-specific settings based on the provided defaults
 
-local options = {
-    name = { x = 300, y = 30, show = true},
-    hp = { x = 300, y = 60, show = true},
-    mp = { x = 300, y = 90, show = true},
-    tp = { x = 300, y = 120, show = true},
-}
-
-local handler = function(field, visibility, x, y)
+local handle_field = function(field, visibility, x, y)
     local info = options[field]
     if not info then
         info = { x = 0, y = 0} -- Set default positions because these are optional and may be nil
@@ -288,13 +281,13 @@ local handler = function(field, visibility, x, y)
 end
 
 local test_command = command.new('test')
-test_command:register(handler, '<field:string>', '<visibility:one_of(show,hide)>', '[x:number]', '[y:number]')
+test_command:register(handle_field, '<field:string>', '<visibility:one_of(show,hide)>', '[x:number]', '[y:number]')
 
 ui.display(function()
     for key, info in pairs(options) do
         if info.show then
             ui.location(info.x, info.y)
-            ui.text(tostring(player[key]) or '-')
+            ui.text(tostring(player[key] or '-'))
         end
     end
 end)
