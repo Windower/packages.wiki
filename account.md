@@ -6,12 +6,12 @@ local account = require('account')
 
 The `account` table has the following entries:
 * [account.login](#accountlogin) Event, triggers when logging in
-* [account.logout](#chattext_added) Event, triggers when logging out
-* [account.logged_in](#accountlogged_in) Where or not the user is currently logged into an account
-* [account.name](#accountname) The name of the current account
-* [account.server](#accountserver) The server ID of the current account
-* [account.server_name](#accountserver_name) The server name of the current account
-* [account.id](#accountid) The id of the current account
+* [account.logout](#accountlogout) Event, triggers when logging out
+* [account.logged_in](#accountlogged_in-boolean) Where or not the user is currently logged into an account
+* [account.name](#accountname-string) The name of the current account
+* [account.server](#accountserver-integer) The server ID of the current account
+* [account.server_name](#accountserver_name-string) The server name of the current account
+* [account.id](#accountid-integer) The id of the current account
 
 ---
 
