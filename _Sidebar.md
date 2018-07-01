@@ -9,8 +9,7 @@
 - [Package Types](Package-Types)
 - [Package Manifest](Package-Manifest)
 
-### Library Reference
-- [Syntax Notes](Syntax-Notes)
+### [Library Reference](Library-Reference)
 - [[account]]
 - [chat](chat)
 - [command](command)
