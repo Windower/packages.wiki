@@ -47,8 +47,7 @@ function ui.display(fn : function)
 
 > A function that contains UI widget calls and other supporting logic.
 > 
-> **Note:** Any code included in this function is called on each frame render operation. <br/>
-> Consider the performance impact and move logic that does not need to run that frequently outside the `ui.display` function.
+> **Note:** All code included in this function is called on every frame render operation. Consider the performance impact and move logic that does not really need to run that frequently outside the `ui.display` function.
 
 ### Return
 This function does not return any values.
