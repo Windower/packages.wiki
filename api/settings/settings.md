@@ -8,6 +8,7 @@ The `settings` table has the following entries:
 
 - [settings.load](#settingsload) : Loads a set of configuration options from a file.
 - [settings.save](#settingssave) : Saves a set of configuration options to a file.
+- [settings.settings_change](#settingssettings_change) : Event that triggers when the configuration options are reparsed.
 
 ---
 
@@ -47,8 +48,10 @@ function settings.save(options : table)
 **options** *table*
 > The table that contains the configuration options to save.
 
+<br/><br/>
+
 ## settings.settings_change
-An event that triggers on account login and account logout, when the configuration options are reparsed.
+An event that triggers when the configuration options are reparsed, currently on account login and account logout.
 
 ### Definition
 ```ts
