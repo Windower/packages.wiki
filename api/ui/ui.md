@@ -305,7 +305,7 @@ Renders an image from a source file.
 
 ### Definition
 ```ts
-function ui.image(path : string, color : color_value = 'white')
+function ui.image(path : string, color : color_value = ui.color.white)
 ```
 
 ### Parameters
@@ -313,7 +313,7 @@ function ui.image(path : string, color : color_value = 'white')
 **path** *string*
 > The absolute path to the source image file.
 
-**color** *[color_value](ui.color)* [default: `ui.color[white]`]
+**color** *[color_value](ui.color)* [default: `ui.color.white`]
 > The color to overlay on the rendered image.
 
 ### Return
@@ -326,14 +326,14 @@ Renders a progress bar widget.
 
 ### Definition
 ```ts
-function ui.progress(value : number, color : color_value = 'accent')
+function ui.progress(value : number, color : color_value = ui.color.accent)
 ```
 
 ### Parameters
 **value** *number*
 > Fractional number representing the percentage of the progress bar that is filled.
 
-**color** *[color_value](ui.color)* [default: `ui.color[accent]`]
+**color** *[color_value](ui.color)* [default: `ui.color.accent`]
 > The color used to fill the progress bar.
 
 ### Return
@@ -379,7 +379,7 @@ Renders an interactive slider widget.
 
 ### Definition
 ```ts
-function ui.slider(id : string, value : number, min : number = 0, max : number = 1, color : color_value = 'accent', enabled : boolean = true) : number
+function ui.slider(id : string, value : number, min : number = 0, max : number = 1, color : color_value = ui.color.accent, enabled : boolean = true) : number
 ```
 
 ### Parameters
@@ -396,7 +396,7 @@ function ui.slider(id : string, value : number, min : number = 0, max : number =
 **max** *number* [default: `1`]
 > The maximum value for the slider.
 
-**color** *color_value* [default: `ui.color[accent]`]
+**color** *color_value* [default: `ui.color.accent`]
 > The integer value of the color used to fill the slider.
 
 **enabled** *boolean* [default: `true`]
@@ -414,7 +414,7 @@ Renders a widget containing [optionally-formatted](ui-text-formatting) text.
 
 ### Definition
 ```ts
-function ui.text(text : string, color : color_value = 'white')
+function ui.text(text : string, color : color_value = ui.color.white)
 ```
 
 ### Parameters
@@ -422,7 +422,7 @@ function ui.text(text : string, color : color_value = 'white')
 **text** *string*
 > The string of text to render in the widget. The string may include basic Markdown formatting and [formatting strings](ui-text-formatting).
 
-**color** *color_value* [default: `ui.color[white]`]
+**color** *color_value* [default: `ui.color.white`]
 > The integer value of the color for the text.
 
 ### Return
