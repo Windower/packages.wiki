@@ -14,8 +14,8 @@
 - [ui.location](ui#uilocation)
 - [ui.size](ui#uisize)
 - [ui.space](ui#uispace)
-- [ui.unindent](ui#uiunindent)
 - [ui.indent](ui#uiindent)
+- [ui.unindent](ui#uiunindent)
 
 #### Widget Functions
 

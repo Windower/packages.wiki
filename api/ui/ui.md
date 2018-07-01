@@ -12,8 +12,8 @@ The `ui` table has the following entries:
 - [ui.location](#uilocation)
 - [ui.size](#uisize)
 - [ui.space](#uispace)
-- [ui.unindent](#uiunindent)
 - [ui.indent](#uiindent)
+- [ui.unindent](#uiunindent)
 
 **[Widget Functions](#widget-functions)**
 - [ui.button](#uibutton)
@@ -82,65 +82,211 @@ function ui.window(id : string, state : window_state, fn : function) : window_st
 **fn** *function*
 > The function that defines the UI widgets drawn within the window.
 >
-> **Note:** Widgets created inside a window are positioned relative to the extents of the window, not the entire game screen as with widgets created directly inside the [ui.display](#uidisplay) function.
+> **Note:** Widgets created inside a window are positioned relative to the extents of the window, rather than relative to the entire game screen as with widgets created directly inside the [ui.display](#uidisplay) function.
+
+### Return
+**state** *[window_state](ui-window_state)*
+> A table containing the configuration state of the window.
+
+**closed** *boolean*
+> Specifies whether the window is closed.
 
 <br/><br/>
 
 ## ui.location
+Specifies the position of the next widget to be rendered.
+
+> **Note:** For widgets inside [ui.display](#uidisplay), the position is relative to the full game window. For widgets inside a [UI window](#uiwindow), the position is relative to the extents of the window.
+
+### Definition
+```ts
+function ui.location(x : number, y : number)
+```
+
+### Parameters
+
+**x** *number*
+> The x-coordinate position for the next widget.
+
+**y** *number*
+> The y-coordinate position for the next widget.
+
+### Return
+This function does not return any values.
 
 <br/><br/>
 
 ## ui.size
+Specifies the dimensions of the next widget to be rendered.
+
+### Definition
+```ts
+function ui.location(width : number, height : number)
+```
+
+### Parameters
+
+**width** *number*
+> The width of the next widget, in pixels.
+
+**height** *number*
+> The height of the next widget, in pixels.
+
+### Return
+This function does not return any values.
 
 <br/><br/>
 
 ## ui.space
 
-<br/><br/>
+### Definition
+```ts
+function ui.space()
+```
 
-## ui.unindent
+### Parameters
+This function has no parameters.
+
+### Return
+This function does not return any values.
 
 <br/><br/>
 
 ## ui.indent
+
+### Definition
+```ts
+function ui.indent()
+```
+
+### Parameters
+This function has no parameters.
+
+### Return
+This function does not return any values.
+
+<br/><br/>
+
+## ui.unindent
+
+### Definition
+```ts
+function ui.unindent()
+```
+
+### Parameters
+This function has no parameters.
 
 <br/><br/>
 
 # Widget Functions
 
 ## ui.button
-Description of the function that is the first table entry.
+Renders a clickable button widget.
+
+### Definition
+```ts
+function ui.button(id : string, text : string, checked : boolean = false, enabled : boolean = true) : boolean
+```
+
+### Parameters
+
+**id** *string*
+> Unique identifier for the widget.
+
+**text** *string*
+> Text label to write on the button.
+
+**checked** *boolean*
+> Specifies whether the button is pressed; used to create a toggle button.
+
+**enabled** *boolean*
+> Specifies whether the button is enabled and can be clicked.
+
+### Return
+
+**pressed** *boolean*
+> The state of the button: **true** for pressed, **false** for not pressed.
 
 <br/><br/>
 
 ## ui.check
 
+### Definition
+### Parameters
+### Return
+This function does not return any values.
+
 <br/><br/>
 
 ## ui.color_picker
+
+### Definition
+### Parameters
+### Return
+This function does not return any values.
 
 <br/><br/>
 
 ## ui.edit
 
+### Definition
+### Parameters
+### Return
+This function does not return any values.
+
 <br/><br/>
 
 ## ui.image
+Renders an image widget from a file.
+
+### Definition
+### Parameters
+### Return
+This function does not return any values.
 
 <br/><br/>
 
 ## ui.progress
 
+
+### Definition
+### Parameters
+### Return
+This function does not return any values.
+
 <br/><br/>
 
 ## ui.radio
+
+### Definition
+### Parameters
+### Return
+This function does not return any values.
 
 <br/><br/>
 
 ## ui.slider
 
+### Definition
+### Parameters
+### Return
+This function does not return any values.
+
 <br/><br/>
 
 ## ui.text
+Renders a widget containing [optionally-formatted](ui-text-formatting) text.
 
-<br/><br/>
+### Definition
+```ts
+function ui.text(text : string, color : ui_color = 'white')
+```
+
+### Parameters
+
+**text** *string*
+> The string of text to render in the widget. The string may include basic Markdown formatting and [formatting strings](ui-text-formatting).
+
+### Return
+This function does not return any values.

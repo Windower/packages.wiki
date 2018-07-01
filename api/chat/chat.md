@@ -29,7 +29,7 @@ function chat.add_text(text : string, type : number = 206, indent: boolean = fal
 **indent** *boolean* [default: `false`]
 > Whether or not to indent the line of text.
 
-## Return
+### Return
 
 This function does not return any values.
 
