@@ -27,7 +27,7 @@ The `ui` table has the following entries:
 - [ui.text](#uitext) : Renders optionally-formatted text
 
 **[Tables](#tables)**
-- [ui.color](ui.color)
+- [ui.color](ui.color) : A collection of color-related helper functions and named color constants.
 - [ui.draw](ui.draw)
 ---
 
