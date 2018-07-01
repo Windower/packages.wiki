@@ -32,3 +32,6 @@
 #### Types
 - [edit_options](ui-edit_options)
 - [window_state](ui-window_state)
+
+#### Additional Information
+- [Formatting Text](ui-text-formatting)
