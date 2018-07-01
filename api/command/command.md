@@ -47,13 +47,13 @@ function command.new(name : string) : command_object
 
 ### Parameters
 
-`name`: string
+**name** *string*
 
 > The name of the command. Will be used as the command prefix when entering commands, e.g. when using `test` as the name, the command can be triggered by typing `/test ...` into the console or chat log.
 
 ### Return
 
-`command_object`: [command_object](command_object)
+**command_object** *[command_object](command_object)*
 
 > The command object associated with the specified name. Can be used to register functions to specific commands.
 
@@ -68,7 +68,7 @@ function command.delete(command_object : command_object)
 
 ### Parameters
 
-`command_object`: [command_object](command_object)
+**command_object** *[command_object](command_object)*
 
 > The command object which was previously returned by [command.new](command.new).
 
