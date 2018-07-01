@@ -177,6 +177,9 @@ function ui.unindent()
 ### Parameters
 This function has no parameters.
 
+### Return
+This function does not return any values.
+
 <br/><br/>
 
 # Widget Functions
@@ -238,20 +241,41 @@ This function does not return any values.
 <br/><br/>
 
 ## ui.image
-Renders an image widget from a file.
+Renders an image from a source file.
 
 ### Definition
+```ts
+function ui.image(path : string, color : ui_color = 'white')
+```
+
 ### Parameters
+
+**path** *string*
+> The absolute path to the source image file.
+
+**color** *[ui_color](ui.color)*
+> The color to overlay on the rendered image.
+
 ### Return
 This function does not return any values.
 
 <br/><br/>
 
 ## ui.progress
-
+Renders a progress bar widget.
 
 ### Definition
+```ts
+function ui.progress(value : number, color : ui_color = 'accent')
+```
+
 ### Parameters
+**value** *number*
+> Fractional number representing the percentage of the progress bar that is filled.
+
+**color** *[ui_color](ui.color)*
+> The color used to fill the progress bar.
+
 ### Return
 This function does not return any values.
 
