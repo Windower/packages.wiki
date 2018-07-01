@@ -10,6 +10,7 @@
 - [Package Manifest](Package-Manifest)
 
 ### Library Reference
+- [Syntax Notes](Syntax-Notes)
 - [[account]]
 - [chat](chat)
 - [command](command)
