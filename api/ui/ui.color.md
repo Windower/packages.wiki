@@ -52,13 +52,13 @@ function ui.color.hsv(h : number, s : number, v : number, a : number = 255) : co
 ### Parameters
 
 **h** *number*
-> The hue component, from `0` to `255`.
+> The hue component, from `0` to `360`.
 
 **s** *number*
-> The saturation component, from `0` to `255`.
+> The saturation component, from `0` to `1`.
 
 **v** *number*
-> The value component, from `0` to `255`.
+> The value component, from `0` to `1`.
 
 **a** *number* [default: `255`]
 > The alpha component, from `0` to `255`.
