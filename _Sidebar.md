@@ -28,7 +28,7 @@
 - [[settings]]
 - [[shared]]
 - [status_effects](status_effects)
-- [[ui]]
+- [ui](ui)
 
 ### External Libraries
 - [reflect](https://github.com/corsix/ffi-reflect)
