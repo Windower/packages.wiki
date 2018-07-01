@@ -113,11 +113,11 @@ ui.display(function()
     ui.location(300, 30)
     ui.text(player.name or '-')
     ui.location(300, 60)
-    ui.text(player.hp or '-')
+    ui.text(tostring(player.hp) or '-')
     ui.location(300, 90)
-    ui.text(player.mp or '-')
+    ui.text(tostring(player.mp) or '-')
     ui.location(300, 120)
-    ui.text(player.tp or '-')
+    ui.text(tostring(player.tp) or '-')
 end)
 ```
 
@@ -154,7 +154,7 @@ ui.display(function()
     for key, info in pairs(options) do
         if info.show then
             ui.location(info.x, info.y)
-            ui.text(player[key] or '-')
+            ui.text(tostring(player[key]) or '-')
         end
     end
 end)
@@ -204,7 +204,7 @@ local handler = function(field, visibility, x, y)
 end
 ```
 
-And with that, everything works as expected.
+And with that, everything works as expected. Now it supports adding any value that is available in the player table dynamically via commands.
 
 ## Persisting settings
 
@@ -294,7 +294,7 @@ ui.display(function()
     for key, info in pairs(options) do
         if info.show then
             ui.location(info.x, info.y)
-            ui.text(player[key] or '-')
+            ui.text(tostring(player[key]) or '-')
         end
     end
 end)
