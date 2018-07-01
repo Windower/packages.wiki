@@ -26,7 +26,7 @@
 - [[player]]
 - [[resources]]
 - [[sets]]
-- [[settings]]
+- [settings](settings)
 - [[shared]]
 - [status_effects](status_effects)
 - [ui](ui)
