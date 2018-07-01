@@ -5,12 +5,10 @@ local chat = require('chat')
 ```
 
 The `chat` table has the following entries:
-* [chat.add_text](#chatadd_text) Adds text to the FFXI chat log
-* [chat.text_added](#chattext_added) Event, triggered when text is added to the chat log
+* [chat.add_text](#chatadd_text) : Adds text to the FFXI chat log.
+* [chat.text_added](#chattext_added) : An event that is triggered when text is added to the chat log.
 
 ---
-
-<br/>
 
 ## chat.add_text
 Outputs a line of text to the FFXI chat log.
