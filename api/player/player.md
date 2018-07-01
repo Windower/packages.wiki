@@ -7,43 +7,43 @@ local skills = player.skills -- Exclude for library root tables
 ```
 
 The `player` table has the following entries:
-* [player.job_levels](player.job_leves) : Job levels (table)
-* [player.skills](player.skills) : Skill information (table)
-* [player.pos](player.pos) : Character position information (table)
-* [player.model](player.model) : Character Model information (table)
+* [**player.job_levels**](player.job_leves) : Job levels (table)
+* [**player.skills**](player.skills) : Skill information (table)
+* [**player.pos**](player.pos) : Character position information (table)
+* [**player.model**](player.model) : Character Model information (table)
 
-* player.id : charcter ID
-* player.index : index in entities array
+* **player.id** : charcter ID
+* **player.index** : index in entities array
 
-* player.hp : Current HP
-* player.hp_max : max hit point count
-* player.hp_precent : current HP precentage. 0 to 100
+* **player.hp** : Current HP
+* **player.hp_max** : Max hit point count
+* **player.hp_precent** : Current HP precentage. 0 to 100
 
-* player.mp : current mana point count
-* player.mp_max : max MP
-* player.mp_precent : Current MP precentage. 0 to 100
+* **player.mp** : Current mana point count
+* **player.mp_max** : Max MP
+* **player.mp_precent** : Current MP precentage. 0 to 100
 
-* player.tp : Current TP
+* **player.tp** : Current TP
 
-* player.main_job_id : Current main job id
-* player.main_job_level : Current main job level
-* player.sub_job_id : Current sub job id
-* player.sub_job_level : Current sub job level
-* player.superior_level : Superior level
-* player.item_level : Current Item level
-* player.exp : Current experience
-* player.exp_required : Required experience to next level
+* **player.main_job_id** : Current main job id
+* **player.main_job_level** : Current main job level
+* **player.sub_job_id** : Current sub job id
+* **player.sub_job_level** : Current sub job level
+* **player.superior_level** : Superior level
+* **player.item_level** : Current Item level
+* **player.exp** : Current experience
+* **player.exp_required** : Required experience to next level
 
 
-* player.target_index : Current targets index in entities array
-* player.movement_speed : Current movement speed
-* player.animation_speed : Current animation speed
+* **player.target_index** : Current targets index in entities array
+* **player.movement_speed** : Current movement speed
+* **player.animation_speed** : Current animation speed
 
-* player.title_id : Current title's ID
-* player.nation_id : Current Nation's ID
-* player.nation_rank : Current rank in nation
-* player.nation_rank_points : Current rank points in nation
-* player.home_point_zone_id : Current home point zone ID
+* **player.title_id** : Current title's ID
+* **player.nation_id** : Current Nation's ID
+* **player.nation_rank** : Current rank in nation
+* **player.nation_rank_points** : Current rank points in nation
+* **player.home_point_zone_id** : Current home point zone ID
 
 ---
 
