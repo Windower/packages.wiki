@@ -1,9 +1,9 @@
 This section contains reference information about the custom Lua libraries available with Windower.
 
 ## About Function Signatures
-Function signatures in the Library Reference are specified using TypeScript syntax. This results in an appearance that is similar to standard Lua, but with some additional information about parameter types and default values.
+Function signatures in the Library Reference are specified with some additional information about parameter types and default values.
 
-> **Example:** `ui.button` TypeScript function signature
+> **Example:** `ui.button` function signature
 >
 > ```ts
 > function ui.button(id : string, text : string, checked : boolean = false, enabled : boolean = true) : boolean
@@ -17,10 +17,10 @@ From this example, we can see that the function takes four parameters:
 
 We can also see that the function itself returns a single `boolean` value.
 
-By removing all the additional TypeScript information from the signature, we are left with valid Lua syntax.
+By removing all the additional parameter type information from the signature, we are left with valid Lua syntax.
 For example, removing ` : string` from the `id` parameter, and so on, gives us this:
 
-> **Example:** `ui.button` signature, with TypeScript additions removed
+> **Example:** `ui.button` function signature, with type information removed
 >
 > ```ts
 > function ui.button(id, text, checked, enabled)
