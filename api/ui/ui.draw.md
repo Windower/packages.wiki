@@ -29,3 +29,7 @@ function ui.draw.rectangle(x : number, y : number, width : number, height : numb
 
 **color** *[color_value](ui.color)*
 > The color in which the rectangle should be drawn.
+
+### Return
+
+This function does not return any values.
