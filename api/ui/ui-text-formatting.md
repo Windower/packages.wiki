@@ -23,7 +23,7 @@ When the values are unambiguous, the component name may be omitted. In cases whe
 > local format = 'typeface:Arial size:20px stretch:normal weight:bold style:italic strikethrough:false underline:false color:red stroke:2px black'
 > ```
 >
-> In practice, this can normally be simplified greatly, because most token values are inherently unambiguous.
+> In practice, this can normally be greatly simplified because most token values are inherently unambiguous.
 >
 > ```lua
 > local format = 'Arial 20px bold italic red stroke:2px black'
