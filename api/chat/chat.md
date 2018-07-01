@@ -10,6 +10,8 @@ The `chat` table has the following entries:
 
 ---
 
+<br/>
+
 ## chat.add_text
 Outputs a line of text to the FFXI chat log.
 
