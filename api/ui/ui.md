@@ -34,32 +34,24 @@ The `ui` table has the following entries:
 # General Functions
 
 ## ui.display
+Registers a function containing user interface widgets and logic with the immediate-mode GUI handler.
 
 ### Definition
 ```ts
-// TypeScript formatted function definition
-function libname.tablename.entry1(param1 : type1, param2 : type2 = 'default_value') : return_type
+function ui.display(fn : function)
 ```
 
 ### Parameters
 
-**param1** *type1*
+**fn** *function*
 
-> Description of parameter 1
-
-**param2** *[type2](type2)* [default: `default_value`]
-
-> Indicates the source of the command.
->
-> ```lua
-> -- Lua example if necessary
-> ```
+> A function that contains UI widget calls and other supporting logic.
+> 
+> **Note:** Any code included in this function is called on each frame render operation. <br/>
+> Consider the performance impact and move logic that does not need to run that frequently outside the `ui.display` function.
 
 ### Return
-
-**entry1** *return_type*
-
-> Description of whatever the function returns.
+This function does not return any values.
 
 <br/><br/>
 
@@ -200,10 +192,10 @@ function ui.button(id : string, text : string, checked : boolean = false, enable
 **text** *string*
 > Text label to write on the button.
 
-**checked** *boolean*
+**checked** *boolean* [default: `false`]
 > Specifies whether the button is pressed; used to create a toggle button.
 
-**enabled** *boolean*
+**enabled** *boolean* [default: `true`]
 > Specifies whether the button is enabled and can be clicked.
 
 ### Return
@@ -218,7 +210,7 @@ Renders a three-state checkbox widget.
 
 ### Definition
 ```ts
-function ui.check(id : string, checked : boolean = nil, enabled : boolean = true) : boolean
+function ui.check(id : string, text : string, checked : boolean = nil, enabled : boolean = true) : boolean
 ```
 
 ### Parameters
@@ -226,13 +218,16 @@ function ui.check(id : string, checked : boolean = nil, enabled : boolean = true
 **id** *string*
 > Unique identifier for the widget.
 
-**checked** *boolean*
+**text** *string*
+> The text label attached to the checkbox.
+
+**checked** *boolean* [default: `nil`]
 > Specifies the current state of the checkbox:
 > - **true** : The box is checked.
 > - **false** : The box is unchecked.
 > - **nil** : The box is indeterminate.
 
-**enabled** *boolean*
+**enabled** *boolean* [default: `true`]
 > Specifies whether the checkbox is enabled and can be toggled.
 
 ### Return
@@ -261,7 +256,7 @@ function ui.color_picker(id : string, color : color_value, enabled : boolean = t
 **color** *[color_value](ui.color)*
 > The integer value of the color currently selected in the color picker.
 
-**enabled** *boolean*
+**enabled** *boolean* [default: `true`]
 > Specifies whether the color picker is enabled and can be manipulated.
 
 ### Return
@@ -272,11 +267,31 @@ function ui.color_picker(id : string, color : color_value, enabled : boolean = t
 <br/><br/>
 
 ## ui.edit
+Renders an interactive edit box widget.
 
 ### Definition
+```ts
+function ui.edit(id : string, text : string, options : edit_options = none, enabled : boolean = true) : string
+```
+
 ### Parameters
+
+**id** *string*
+> Unique identifier for the widget.
+
+**text** *string*
+> The text currently entered in the edit box.
+
+**options** *[edit_options](ui-edit_options)* [default: `none`]
+> The editing options that control the behavior of the edit box.
+
+**enabled** *boolean* [default: `true`]
+> Specifies whether the edit box is enabled and can be interacted with.
+
 ### Return
-This function does not return any values.
+
+**text** *string*
+> The text currently entered in the edit box.
 
 <br/><br/>
 
@@ -293,7 +308,7 @@ function ui.image(path : string, color : color_value = 'white')
 **path** *string*
 > The absolute path to the source image file.
 
-**color** *[color_value](ui.color)*
+**color** *[color_value](ui.color)* [default: `ui.color[white]`]
 > The color to overlay on the rendered image.
 
 ### Return
@@ -313,7 +328,7 @@ function ui.progress(value : number, color : color_value = 'accent')
 **value** *number*
 > Fractional number representing the percentage of the progress bar that is filled.
 
-**color** *[color_value](ui.color)*
+**color** *[color_value](ui.color)* [default: `ui.color[accent]`]
 > The color used to fill the progress bar.
 
 ### Return
@@ -322,20 +337,70 @@ This function does not return any values.
 <br/><br/>
 
 ## ui.radio
+Renders a radio button widget.
 
 ### Definition
+```ts
+function ui.radio(id : string, text : string, checked : boolean, enabled : boolean = true) : boolean
+```
+
 ### Parameters
+
+**id** *string*
+> Unique identifier for the widget.
+
+**text** *string*
+> The text label attached to the radio button.
+
+**checked** *boolean*
+> Specifies the current state of the radio button:
+> - **true** : The radio button is selected.
+> - **false** : The radio button is not selected.
+
+**enabled** *boolean* [default: `true`]
+> Specifies whether the radio button is enabled and can be toggled.
+
 ### Return
-This function does not return any values.
+
+**checked** *boolean*
+> The current state of the radio button:
+> - **true** : The radio button is selected.
+> - **false** : The radio button is not selected.
 
 <br/><br/>
 
 ## ui.slider
+Renders an interactive slider widget.
 
 ### Definition
+```ts
+function ui.slider(id : string, value : number, min : number = 0, max : number = 1, color : color_value = 'accent', enabled : boolean = true) : number
+```
+
 ### Parameters
+
+**id** *string*
+> Unique identifier for the widget.
+
+**value** *number*
+> The current value specified by the position of the slider.
+
+**min** *number* [default: `0`]
+> The minimum value for the slider.
+
+**max** *number* [default: `1`]
+> The maximum value for the slider.
+
+**color** *color_value* [default: `ui.color[accent]`]
+> The integer value of the color used to fill the slider.
+
+**enabled** *boolean* [default: `true`]
+> Specifies whether the radio button is enabled and can be toggled.
+
 ### Return
-This function does not return any values.
+
+**value** *number*
+> The current value specified by the position of the slider.
 
 <br/><br/>
 
@@ -351,6 +416,9 @@ function ui.text(text : string, color : color_value = 'white')
 
 **text** *string*
 > The string of text to render in the widget. The string may include basic Markdown formatting and [formatting strings](ui-text-formatting).
+
+**color** *color_value* [default: `ui.color[white]`]
+> The integer value of the color for the text.
 
 ### Return
 This function does not return any values.
