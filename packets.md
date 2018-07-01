@@ -78,7 +78,7 @@ This function does not return any values.
 
 <br/><br/>
 
-## packet:new
+## packets:new
 
 Creates a new packet object of the category.
 
