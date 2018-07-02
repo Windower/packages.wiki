@@ -422,8 +422,8 @@ function ui.text(text : string, options : table = nil)
 **text** *string*
 > The string of text to render in the widget. The string may include basic Markdown formatting and [formatting strings](ui-text-formatting).
 
-**options** *table*
-> An optional table containing display parameters:
+**options** *table* [default: `nil`]
+> A table containing optional display parameters:
 > 
 > **color** *color_value* [default: `ui.color.white`]<br/>
 > The integer value of the color for the text.
