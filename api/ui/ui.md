@@ -186,7 +186,7 @@ Renders a clickable button widget.
 
 ### Definition
 ```ts
-function ui.button(id : string, text : string, checked : boolean = false, enabled : boolean = true) : boolean
+function ui.button(id : string, text : string, options : table = nil) : boolean
 ```
 
 ### Parameters
@@ -197,10 +197,13 @@ function ui.button(id : string, text : string, checked : boolean = false, enable
 **text** *string*
 > Text label to write on the button.
 
-**checked** *boolean* [default: `false`]
+**options** *table* [default: `nil`]
+> A table containing optional widget parameters:
+>
+> **checked** *boolean* [default: `false`]<br/>
 > Specifies whether the button is pressed; used to create a toggle button.
-
-**enabled** *boolean* [default: `true`]
+>
+> **enabled** *boolean* [default: `true`]<br/>
 > Specifies whether the button is enabled and can be clicked.
 
 ### Return
@@ -215,7 +218,7 @@ Renders a three-state checkbox widget.
 
 ### Definition
 ```ts
-function ui.check(id : string, text : string, checked : boolean = nil, enabled : boolean = true) : boolean
+function ui.check(id : string, text : string, options : table = nil) : boolean
 ```
 
 ### Parameters
@@ -226,13 +229,17 @@ function ui.check(id : string, text : string, checked : boolean = nil, enabled :
 **text** *string*
 > The text label attached to the checkbox.
 
-**checked** *boolean* [default: `nil`]
+**options** *table* [default: `nil`]
+> A table containing optional widget parameters:
+>
+> **checked** *boolean* [default: `nil`]<br/>
 > Specifies the current state of the checkbox:
+>
 > - **true** : The box is checked.
 > - **false** : The box is unchecked.
 > - **nil** : The box is indeterminate.
-
-**enabled** *boolean* [default: `true`]
+>
+> **enabled** *boolean* [default: `true`]<br/>
 > Specifies whether the checkbox is enabled and can be toggled.
 
 ### Return
@@ -250,7 +257,7 @@ Renders a graphical color picker widget.
 
 ### Definition
 ```ts
-function ui.color_picker(id : string, color : color_value, enabled : boolean = true) : color_value
+function ui.color_picker(id : string, color : color_value, options : table = nil) : color_value
 ```
 
 ### Parameters
@@ -261,7 +268,10 @@ function ui.color_picker(id : string, color : color_value, enabled : boolean = t
 **color** *[color_value](ui.color)*
 > The integer value of the color currently selected in the color picker.
 
-**enabled** *boolean* [default: `true`]
+**options** *table* [default: nil]
+> A table containing optional widget parameters:
+>
+> **enabled** *boolean* [default: `true`]<br/>
 > Specifies whether the color picker is enabled and can be manipulated.
 
 ### Return
@@ -276,7 +286,7 @@ Renders an interactive edit box widget.
 
 ### Definition
 ```ts
-function ui.edit(id : string, text : string, options : edit_options = none, enabled : boolean = true) : string
+function ui.edit(id : string, text : string, options : table = nil) : string
 ```
 
 ### Parameters
@@ -287,10 +297,12 @@ function ui.edit(id : string, text : string, options : edit_options = none, enab
 **text** *string*
 > The text currently entered in the edit box.
 
-**options** *[edit_options](ui-edit_options)* [default: `none`]
-> The editing options that control the behavior of the edit box.
-
-**enabled** *boolean* [default: `true`]
+**options** *table* [default: nil]
+> A table containing optional widget parameters:
+> 
+> `need to add missing edit params`
+>
+> **enabled** *boolean* [default: `true`]<br/>
 > Specifies whether the edit box is enabled and can be interacted with.
 
 ### Return
@@ -305,7 +317,7 @@ Renders an image from a source file.
 
 ### Definition
 ```ts
-function ui.image(path : string, color : color_value = ui.color.white)
+function ui.image(path : string, options : table = nil)
 ```
 
 ### Parameters
@@ -313,7 +325,10 @@ function ui.image(path : string, color : color_value = ui.color.white)
 **path** *string*
 > The absolute path to the source image file.
 
-**color** *[color_value](ui.color)* [default: `ui.color.white`]
+**options** *table* [default: nil]
+> A table containing optional widget parameters:
+>
+> **color** *[color_value](ui.color)* [default: `ui.color.white`]<br/>
 > The color to overlay on the rendered image.
 
 ### Return
@@ -326,14 +341,17 @@ Renders a progress bar widget.
 
 ### Definition
 ```ts
-function ui.progress(value : number, color : color_value = ui.color.accent)
+function ui.progress(value : number, options : table = nil)
 ```
 
 ### Parameters
 **value** *number*
 > Fractional number representing the percentage of the progress bar that is filled.
 
-**color** *[color_value](ui.color)* [default: `ui.color.accent`]
+**options** *table* [default: nil]
+> A table containing optional widget parameters:
+>
+> **color** *[color_value](ui.color)* [default: `ui.color.accent`]<br/>
 > The color used to fill the progress bar.
 
 ### Return
@@ -346,7 +364,7 @@ Renders a radio button widget.
 
 ### Definition
 ```ts
-function ui.radio(id : string, text : string, checked : boolean, enabled : boolean = true) : boolean
+function ui.radio(id : string, text : string, checked : boolean, options : table = nil) : boolean
 ```
 
 ### Parameters
@@ -362,7 +380,10 @@ function ui.radio(id : string, text : string, checked : boolean, enabled : boole
 > - **true** : The radio button is selected.
 > - **false** : The radio button is not selected.
 
-**enabled** *boolean* [default: `true`]
+**options** *table* [default: nil]
+> A table containing optional widget parameters:
+>
+> **enabled** *boolean* [default: `true`]<br/>
 > Specifies whether the radio button is enabled and can be toggled.
 
 ### Return
@@ -379,7 +400,7 @@ Renders an interactive slider widget.
 
 ### Definition
 ```ts
-function ui.slider(id : string, value : number, min : number = 0, max : number = 1, color : color_value = ui.color.accent, enabled : boolean = true) : number
+function ui.slider(id : string, value : number, options : table = nil) : number
 ```
 
 ### Parameters
@@ -390,16 +411,19 @@ function ui.slider(id : string, value : number, min : number = 0, max : number =
 **value** *number*
 > The current value specified by the position of the slider.
 
-**min** *number* [default: `0`]
+**options** *table* [default: nil]
+> A table containing optional widget parameters:
+>
+> **min** *number* [default: `0`]<br/>
 > The minimum value for the slider.
-
-**max** *number* [default: `1`]
+>
+> **max** *number* [default: `1`]<br/>
 > The maximum value for the slider.
-
-**color** *color_value* [default: `ui.color.accent`]
+>
+> **color** *color_value* [default: `ui.color.accent`]<br/>
 > The integer value of the color used to fill the slider.
-
-**enabled** *boolean* [default: `true`]
+>
+> **enabled** *boolean* [default: `true`]<br/>
 > Specifies whether the radio button is enabled and can be toggled.
 
 ### Return
@@ -423,7 +447,7 @@ function ui.text(text : string, options : table = nil)
 > The string of text to render in the widget. The string may include basic Markdown formatting and [formatting strings](ui-text-formatting).
 
 **options** *table* [default: `nil`]
-> A table containing optional display parameters:
+> A table containing optional widget parameters:
 > 
 > **color** *color_value* [default: `ui.color.white`]<br/>
 > The integer value of the color for the text.
