@@ -268,7 +268,7 @@ function ui.color_picker(id : string, color : color_value, options : table = nil
 **color** *[color_value](ui.color)*
 > The integer value of the color currently selected in the color picker.
 
-**options** *table* [default: nil]
+**options** *table* [default: `nil`]
 > A table containing optional widget parameters:
 >
 > **enabled** *boolean* [default: `true`]<br/>
@@ -297,7 +297,7 @@ function ui.edit(id : string, text : string, options : table = nil) : string
 **text** *string*
 > The text currently entered in the edit box.
 
-**options** *table* [default: nil]
+**options** *table* [default: `nil`]
 > A table containing optional widget parameters:
 > 
 > `need to add missing edit params`
@@ -325,7 +325,7 @@ function ui.image(path : string, options : table = nil)
 **path** *string*
 > The absolute path to the source image file.
 
-**options** *table* [default: nil]
+**options** *table* [default: `nil`]
 > A table containing optional widget parameters:
 >
 > **color** *[color_value](ui.color)* [default: `ui.color.white`]<br/>
@@ -348,7 +348,7 @@ function ui.progress(value : number, options : table = nil)
 **value** *number*
 > Fractional number representing the percentage of the progress bar that is filled.
 
-**options** *table* [default: nil]
+**options** *table* [default: `nil`]
 > A table containing optional widget parameters:
 >
 > **color** *[color_value](ui.color)* [default: `ui.color.accent`]<br/>
@@ -380,7 +380,7 @@ function ui.radio(id : string, text : string, checked : boolean, options : table
 > - **true** : The radio button is selected.
 > - **false** : The radio button is not selected.
 
-**options** *table* [default: nil]
+**options** *table* [default: `nil`]
 > A table containing optional widget parameters:
 >
 > **enabled** *boolean* [default: `true`]<br/>
@@ -411,7 +411,7 @@ function ui.slider(id : string, value : number, options : table = nil) : number
 **value** *number*
 > The current value specified by the position of the slider.
 
-**options** *table* [default: nil]
+**options** *table* [default: `nil`]
 > A table containing optional widget parameters:
 >
 > **min** *number* [default: `0`]<br/>
