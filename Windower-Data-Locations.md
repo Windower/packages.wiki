@@ -53,11 +53,13 @@ For development purposes, you can also override the paths that Windower searches
 
 To define override paths, create an `overrides.xml` file next to `profiles.xml` in your **Settings Path** folder, with the following contents:
 
-```xml
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<overrides>
-  <path>C:\path\to\packages</path>
-</overrides>
-```
+> **Example:** overrides.xml
+>
+> ```xml
+> <?xml version="1.0" encoding="utf-8" standalone="yes"?>
+> <overrides>
+>   <path>C:\path\to\packages</path>
+> </overrides>
+> ```
 
 You can specify multiple paths, and packages found in a path earlier in the list take priority over those found in paths later in the list.
