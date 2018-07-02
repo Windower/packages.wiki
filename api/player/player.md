@@ -37,7 +37,7 @@ The `player` table has the following entries:
 * **player.exp** : Current experience
 * **player.exp_required** : Required experience to next level
 <br/><br/>
-* **player.target_index** : Current targets index in entities array
+* **player.target_index** : Current target's index in entities array
 * **player.movement_speed** : Current movement speed
 * **player.animation_speed** : Current animation speed
 <br/><br/>
