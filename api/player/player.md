@@ -20,11 +20,11 @@ The `player` table has the following entries:
 <br/><br/>
 * **player.hp** : Current HP
 * **player.hp_max** : Max hit point count
-* **player.hp_precent** : Current HP precentage. 0 to 100
+* **player.hp_percent** : Current HP percentage. 0 to 100
 <br/><br/>
 * **player.mp** : Current mana point count
 * **player.mp_max** : Max MP
-* **player.mp_precent** : Current MP precentage. 0 to 100
+* **player.mp_percent** : Current MP percentage. 0 to 100
 <br/><br/>
 * **player.tp** : Current TP
 <br/><br/>
