@@ -414,7 +414,7 @@ Renders a widget containing [optionally-formatted](ui-text-formatting) text.
 
 ### Definition
 ```ts
-function ui.text(text : string, options : table)
+function ui.text(text : string, options : table = nil)
 ```
 
 ### Parameters
@@ -422,8 +422,8 @@ function ui.text(text : string, options : table)
 **text** *string*
 > The string of text to render in the widget. The string may include basic Markdown formatting and [formatting strings](ui-text-formatting).
 
-**options** : *table*
-> A table of display options, containing the following parameters:
+**options** *table*
+> An optional table containing display parameters:
 > 
 > **color** *color_value* [default: `ui.color.white`]<br/>
 > The integer value of the color for the text.
