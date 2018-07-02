@@ -51,7 +51,7 @@ Variable | Definition
 ## Package Override Paths
 For development purposes, you can also override the paths that Windower searches when loading packages. For example, it will load a package from an override path instead of the same package in the default location.
 
-To define override paths, create an XML file at `%LOCALAPPDATA%\Windower\overrides.xml` with the following contents:
+To define override paths, create an `overrides.xml` file next to `profiles.xml` in your **Settings Path** folder, with the following contents:
 
 ```xml
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
