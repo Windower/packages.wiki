@@ -4,7 +4,7 @@ The `ui.color` table contains the following entries:
 
 - [ui.color.rgb](#uicolorrgb) : Returns the integer color_value of an RGB triad with optional alpha.
 - [ui.color.hsv](#uicolorhsv) : Returns the integer color_value of an HSV triad with optional alpha.
-- [ui.color.rgb](#uicolortorgb) : Returns the RGB components of a specified color.
+- [ui.color.torgb](#uicolortorgb) : Returns the RGB components of a specified color.
 - [ui.color.tohex](#uicolortohex) : Returns the hexadecimal form of a specified color.
 - [ui.color.tohsv](#uicolortohsv) : Returns the HSV components of a specified color.
 - [ui.color.fade](#uicolorfade) : Returns the specified color with a new alpha channel value.
