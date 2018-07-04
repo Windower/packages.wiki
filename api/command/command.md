@@ -27,7 +27,7 @@ function command.input(command : string, source : command_source = 'user')
 
 > The string to input.
 
-**source** *[command_source](enums.command_source)* [default: `user`]
+**source** *[command_source](command_source)* [default: `user`]
 
 > Indicates the source of the command.
 
