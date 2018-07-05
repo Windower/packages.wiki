@@ -35,7 +35,7 @@ function settings.load(defaults : table, path : string = 'settings.lua') : table
 
 <br/><br/>
 
-## settings.load
+## settings.save
 Saves a table of configuration settings to a file.
 
 ### Definition
