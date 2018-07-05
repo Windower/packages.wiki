@@ -16,7 +16,7 @@ This object represents a type definition for a UI window state.
 > The normal window style includes full window chrome and is fully draggable and resizable by default.
 >
 > - **simple**<br/>
-> The simple window style includes minimal window chrome (window borders only) and is resizable by default.
+> The simple window style includes minimal window chrome (borders only) and is resizable by default.
 >
 > - **chromeless**<br/>
 > The chromeless window style omits any window chrome and instead uses a solid-color background rectangle. Chromeless windows are neither draggable nor resizable.
