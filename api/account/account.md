@@ -15,7 +15,7 @@ local account = require('account')
 The `account` table has the following entries:
 * [account.login](#accountlogin) : An event that triggers when logging in.
 * [account.logout](#accountlogout) : An event that triggers when logging out.
-* [account.logged_in](#accountlogged_in-boolean) Boolean that specifies whether the user is currently logged into an account.
+* [account.logged_in](#accountlogged_in-boolean) : Boolean that specifies whether the user is currently logged into an account.
 * [account.name](#accountname-string) : The name of the current account.
 * [account.server](#accountserver-integer) : The server ID of the current account.
 * [account.server_name](#accountserver_name-string) : The server name of the current account.
