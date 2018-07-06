@@ -4,6 +4,14 @@ This library status_effects provides tables of the status effects active on the 
 local status_effects = require('status_effects')
 ```
 
+> ❗ **Dependency Required**
+>
+> To use this library, you must include `status_effects` in the `manifest.xml` file for your package:
+> ```xml
+> <dependency>status_effects</dependency>
+> ```
+
+## Tables
 The `status_effects` table has the following entries:
 * [status_effects.player](status_effects.player) : Table of the player's status effects
 * [status_effects.party](status_effects.party) : Table of party member status effects
