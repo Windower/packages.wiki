@@ -1,4 +1,4 @@
-Widgets and text formatting in the Windower UI library use colors specified as Direct3D integers (`color_value`). This table contains color-related helper functions and color constants to ease the process of working with them.
+Widgets and text formatting in the Windower UI library use colors encoded as signed integers (`color_value`). This table contains color-related helper functions and color constants to ease the process of working with them.
 
 The `ui.color` table contains the following entries:
 
