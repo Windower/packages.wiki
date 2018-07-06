@@ -4,6 +4,11 @@ This library handles data sharing between packages.
 local shared = require('shared')
 ```
 
+> ✔️ **Dependency Not Required**
+>
+> This library does not require an explicit dependency in the `manifest.xml` file for your package.
+
+## Tables
 The `shared` table has the following entries:
 * [shared.new](#sharednew) Creates a new shared object
 * [shared.get](#sharedget) Retrieves a shared object
