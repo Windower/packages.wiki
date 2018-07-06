@@ -3,7 +3,11 @@ The user interface library renders widgets over the game window using an immedia
 ```lua
 local ui = require('ui')
 ```
+> ✔️ **Dependency Not Required**
+>
+> This library does not require an explicit dependency in the `manifest.xml` file for your package.
 
+## Tables
 The `ui` table has the following entries:
 
 **[General Functions](#general-functions)**
