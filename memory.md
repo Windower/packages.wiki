@@ -4,6 +4,14 @@ This library handles memory interactions (both reading and writing). Despite bei
 local memory = require('memory')
 ```
 
+> ❗ **Dependency Required**
+>
+> To use this library, you must include `memory` in the `manifest.xml` file for your package:
+> ```xml
+> <dependency>memory</dependency>
+> ```
+
+## Tables
 The `memory` table has an entry for each value defined in the `types.lua` file, and this can be adjusted dynamically. If you need a memory structure that is not defined in the files you can define it by simple assignment:
 ```lua
 local structs = require('structs')
