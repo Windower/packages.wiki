@@ -6,6 +6,18 @@ local libname = require('libname')
 local tablename = libname.tablename -- Exclude for library root tables
 ```
 
+> ✔️ **Dependency Not Required**
+>
+> This library does not require an explicit dependency in the `manifest.xml` file for your package.
+
+> ❗ **Dependency Required**
+>
+> To use this library, you must include `libraryname` in the `manifest.xml` file for your package:
+> ```xml
+> <dependency>libraryname</dependency>
+> ```
+
+## Tables
 The `libname.tablename` table has the following entries:
 * [libname.tablename.entry1](#libnametablenameentry1) : Description of the first table entry (function)
 * [libname.tablename.entry2](libname.tablename.entry2) : Description of the second table entry (table)
