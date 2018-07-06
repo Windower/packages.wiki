@@ -4,6 +4,14 @@ This library provides data and events related to account information.
 local account = require('account')
 ```
 
+> ❗ **Dependency Required**
+>
+> To use this library, you must include `account` in the `manifest.xml` file for your package:
+> ```xml
+> <dependency>account</dependency>
+> ```
+
+## Tables
 The `account` table has the following entries:
 * [account.login](#accountlogin) : An event that triggers when logging in.
 * [account.logout](#accountlogout) : An event that triggers when logging out.
