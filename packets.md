@@ -4,7 +4,15 @@ This library facilitates dealing with packets.
 local packets = require('packets')
 ```
 
-The `packet` table has the following entries:
+> ❗ **Dependency Required**
+>
+> To use this library, you must include `packets` in the `manifest.xml` file for your package:
+> ```xml
+> <dependency>packets</dependency>
+> ```
+
+## Tables
+The `packets` table has the following entries:
 * [packets:register](#packetsregister) Registers a function to execute on a matching packet
 * [packets:unregister](#packetsunregister) Unregisters a function from the events on a matching packet
 * [packets:new](#packetsnew) Creates a new matching packet
