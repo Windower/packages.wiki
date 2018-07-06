@@ -8,13 +8,6 @@ local command = require('command')
 >
 > This library does not require an explicit dependency in the `manifest.xml` file for your package.
 
-> ❗ **Dependency Required**
->
-> To use this library, you must include `command` in the `manifest.xml` file for your package:
-> ```xml
-> <dependency>command</dependency>
-> ```
-
 ## Tables
 The `command` table has the following entries:
 * [command.input](#commandinput) : Inputs a command to the FFXI chat log
