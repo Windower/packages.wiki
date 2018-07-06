@@ -1,11 +1,17 @@
-player is a library providing information about the player character.
+The player library provides information about the player character.
 
 ```lua
 local player = require('player')
-
-local skills = player.skills -- Exclude for library root tables
 ```
 
+> ❗ **Dependency Required**
+>
+> To use this library, you must include `player` in the `manifest.xml` file for your package:
+> ```xml
+> <dependency>player</dependency>
+> ```
+
+## Tables
 The `player` table has the following entries:
 * [**player.job_levels**](player.job_leves) : Job levels (table)
 * [**player.skills**](player.skills) : Skill information (table)
