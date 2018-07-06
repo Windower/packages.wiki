@@ -4,6 +4,14 @@ This library allows addons to persist and load configuration options.
 local settings = require('settings')
 ```
 
+> ❗ **Dependency Required**
+>
+> To use this library, you must include `settings` in the `manifest.xml` file for your package:
+> ```xml
+> <dependency>settings</dependency>
+> ```
+
+## Tables
 The `settings` table has the following entries:
 
 - [settings.load](#settingsload) : Loads a set of configuration options from a file.
