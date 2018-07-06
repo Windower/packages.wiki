@@ -4,7 +4,13 @@ This library handles command registration for use from within the FFXI chat log 
 local command = require('command')
 ```
 
-> **Note:** To use this library, you must include `command` in your package `manifest.xml`:
+> ✔️ **Dependency Not Required**
+>
+> This library does not require an explicit dependency in the `manifest.xml` file for your package.
+
+> ❗ **Dependency Required**
+>
+> To use this library, you must include `command` in the `manifest.xml` file for your package:
 > ```xml
 > <dependency>command</dependency>
 > ```
