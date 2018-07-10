@@ -4,7 +4,7 @@ This object represents a type definition for a command handler argument.
 
 **check** *function*
 
-> Function to check the argument given to it by the raw command handler. Gets called with the raw string and the [argument's options](command-argument_object#fields) as parameters.
+> Function to check the argument given to it by the raw command handler. Gets called with the raw string and the [argument's options](command-argument_object#fields) as parameters. Returns the parsed value.
 
 **count** *number* or *string*
 
