@@ -208,7 +208,21 @@ And with that, everything works as expected. Now it supports adding any value th
 
 ## Persisting settings
 
-We would not want to enter these settings every time we log in. And adding those commands to an initialization script is also annoying. So instead we'll try to make it remember our settings. That's where the `settings` library comes in. The change from our current code to the one with saved settings is rather trivial:
+We would not want to enter these settings every time we log in. And adding those commands to an initialization script is also annoying. So instead we'll try to make it remember our settings. That's where the `settings` library comes in. At first we need to adjust the manifest for the new dependency:
+
+```xml
+<package>
+  <name>test</name>
+  <version>1.0.0.0</version>
+  <type>addon</type>
+  <dependencies>
+    <dependency>player</dependency>
+    <dependency>settings</dependency>
+  </dependencies>
+</package>
+```
+
+Now we can `require('settings')` to get access to the settings library. The change from our current code to the one with saved settings is rather trivial:
 
 ```lua
 local settings = require('settings')
