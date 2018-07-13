@@ -41,7 +41,10 @@ The `dependencies` element is used to define other libraries and services this a
 Only the libraries defined as other packages need to be listed as dependencies. Internal libraries like `command` and `ui` do not need to be listed as dependencies and are always available.
 
 Note that the manifest is loaded only once. If, during development, you add a new dependency you will need to reset the packages internally using the `/reset packages` command. After that you can reload. This goes for creating new addons as well, so if you only now created it and are already in-game, type `/reset packages` and then you can load your addon by typing `/load test`. It should display a message that it loaded the addon.
-
+```
+> /reset packages
+> /load test
+```
 To make sure it's really loaded let's give it something really simple to do:
 ```lua
 print('testing...')
