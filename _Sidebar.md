@@ -10,26 +10,28 @@
 - [Package Manifest](Package-Manifest)
 
 ### [Library Reference](Library-Reference)
-- [[account]]
+- [account](account)
 - [chat](chat)
 - [command](command)
-- [[enumerable]]
-- [[equipment]]
-- [[event]]
-- [[files]]
-- [[ipc]]
-- [[items]]
-- [[lists]]
-- [[memory]]
-- [[pack]]
-- [[packets]]
-- [[player]]
-- [[resources]]
-- [[sets]]
+- [enumerable](enumerable)
+- [equipment](equipment)
+- [event](event)
+- [files](files)
+- [ipc](ipc)
+- [items](items)
+- [lists](lists)
+- [memory](memory)
+- [pack](pack)
+- [packets](packets)
+- [player](player)
+- [resources](resources)
+- [scanner](scanner)
+- [sets](sets)
 - [settings](settings)
-- [[shared]]
+- [shared](shared)
 - [status_effects](status_effects)
 - [ui](ui)
+- [windower](windower)
 
 ### External Libraries
 - [reflect](https://github.com/corsix/ffi-reflect)
