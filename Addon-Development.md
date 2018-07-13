@@ -148,10 +148,10 @@ local ui = require('ui')
 local player = require('player')
 
 local options = {
-    name = { x = 300, y = 30, show = true},
-    hp = { x = 300, y = 60, show = true},
-    mp = { x = 300, y = 90, show = true},
-    tp = { x = 300, y = 120, show = true},
+    name = { x = 300, y = 30, show = true },
+    hp = { x = 300, y = 60, show = true },
+    mp = { x = 300, y = 90, show = true },
+    tp = { x = 300, y = 120, show = true },
 }
 
 ui.display(function()
@@ -232,10 +232,10 @@ Now we can `require('settings')` to get access to the settings library. The chan
 local settings = require('settings')
 
 local defaults = { -- Change this from `options` to `defaults`
-    name = { x = 300, y = 30, show = true},
-    hp = { x = 300, y = 60, show = true},
-    mp = { x = 300, y = 90, show = true},
-    tp = { x = 300, y = 120, show = true},
+    name = { x = 300, y = 30, show = true },
+    hp = { x = 300, y = 60, show = true },
+    mp = { x = 300, y = 90, show = true },
+    tp = { x = 300, y = 120, show = true },
 }
 
 local options = settings.load(defaults) -- This loads character-specific settings based on the provided defaults
@@ -274,10 +274,10 @@ local player = require('player')
 local ui = require('ui')
 
 local defaults = {
-    name = { x = 300, y = 30, show = true},
-    hp = { x = 300, y = 60, show = true},
-    mp = { x = 300, y = 90, show = true},
-    tp = { x = 300, y = 120, show = true},
+    name = { x = 300, y = 30, show = true },
+    hp = { x = 300, y = 60, show = true },
+    mp = { x = 300, y = 90, show = true },
+    tp = { x = 300, y = 120, show = true },
 }
 
 local options = settings.load(defaults) -- This loads character-specific settings based on the provided defaults
