@@ -44,6 +44,7 @@ Note that the manifest is loaded only once. If, during development, you add a ne
 ```
 > /reset packages
 > /load test
+loaded test
 ```
 To make sure it's really loaded let's give it something really simple to do:
 ```lua
