@@ -10,9 +10,13 @@ This object represents a type definition for a command handler argument.
 
 > Tells the raw command handler how many arguments to consume to make this type. Accepts a number or `'*'` as parameters.
 
+**generate_args** *function*
+
+> Called when generating the syntax for an argument. Called with the [argument's options](command-argument_object#fields) as parameter and returns the argument type's option parameters as a comma-separated string.
+
 **generate** *function*
 
-> Called when generating the syntax for an argument. Called with the [argument's options](command-argument_object#fields) as parameter.
+> Called when generating the syntax for an argument. Called with the [argument's options](command-argument_object#fields) as parameter and returns the argument type's name.
 
 **name** *string*
 
