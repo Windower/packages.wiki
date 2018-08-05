@@ -37,7 +37,7 @@ Reload all currently-loaded packages.
 
 Refresh the package manifest.
 
-    /reset packages
+    /pkg reload
 
 ## Miscellaneous Commands
 Run a specified file in the script environment.
@@ -48,6 +48,6 @@ Evaluate a specified chunk of Lua in the script environment.
 
     /eval <lua>
 
-Reset the script environment or package manager. The default mode is `script`.
+Reset the script environment.
 
-    /reset [script|packages]
+    /reset
