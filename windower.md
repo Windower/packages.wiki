@@ -1,7 +1,7 @@
 Provides access to various Windower variables, such as information about the Windower version, configuration, and the size of the client window.
 
 
-* **windower.version** : Windower version
+* **windower.version** : full Windower version string
 * **windower.version_build** : build version of Windower
 * **windower.version_major** : major build version of Windower
 * **windower.version_minor** : minor build version of Windower
