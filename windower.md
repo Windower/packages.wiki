@@ -2,9 +2,9 @@ Provides access to various Windower variables, such as information about the Win
 
 
 * **windower.version** : full Windower version string
-* **windower.version_build** : build version of Windower
 * **windower.version_major** : major build version of Windower
 * **windower.version_minor** : minor build version of Windower
+* **windower.version_build** : build version of Windower
 * **windower.build_tag** : text description of the build (i.e. "Development Build")
 <br /><br />
 * **windower.scripts_path** : the path to the user script folder
