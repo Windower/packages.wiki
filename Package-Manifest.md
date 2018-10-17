@@ -15,9 +15,9 @@ Dependency | Names of any required dependencies for the package.
 >`math`, `string`, `table`, `io`, `os`, `debug`, `bit`, `jit`, `ffi`, `chat`, `command`, `event`, `packet`, `scanner`, `serializer`, `shared`, `ui`, `windower`, `package`, `coroutine`
 
 ## Refreshing the Manifest
-You can refresh the manifest to pick up any changes, such as new dependencies.
+You can refresh the package manifest to pick up any changes, such as new dependencies.
 ```
-/reset packages
+/pkg reload
 ```
 
 Note that this may require you to reload any packages that had their dependencies changed.
