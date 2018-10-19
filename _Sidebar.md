@@ -23,6 +23,7 @@
 - [memory](memory)
 - [pack](pack)
 - [packets](packets)
+- [party](party)
 - [player](player)
 - [resources](resources)
 - [scanner](scanner)
