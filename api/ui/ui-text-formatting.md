@@ -16,7 +16,9 @@ The formatting string itself consists of a series of optional [component tokens]
 > typeface size stretch weight style strikethrough underline color stroke
 > ```
 
-When the values are unambiguous, the component name may be omitted. In cases where the values may be ambiguous, include the component name and value, separated by a colon. For example: `color:red`.
+When the values are unambiguous, the component name may be omitted. In cases where the values may be ambiguous, include the component name and value, separated by a colon. For example: `color:red`. 
+
+For values that include spaces, or for component tokens that require multiple values, use quotes to surround the values. For example: `typeface:"Courier New"` or `stroke:"2px black"`.
 
 > **Example:** Fully-defined, unambiguous formatting string
 > ```lua
@@ -135,4 +137,4 @@ The following components may be included in a formatting string, in any order:
 >
 > **Note:** The stroke component must always be specified unambiguously.
 >
-> For example: `stroke:2px black`
+> For example: `stroke:"2px black"`
