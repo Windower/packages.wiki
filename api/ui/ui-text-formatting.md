@@ -22,13 +22,13 @@ For values that include spaces, or for component tokens that require multiple va
 
 > **Example:** Fully-defined, unambiguous formatting string
 > ```lua
-> local format = 'typeface:Arial size:20px stretch:normal weight:bold style:italic strikethrough:false underline:false color:red stroke:2px black'
+> local format = 'typeface:Arial size:20px stretch:normal weight:bold style:italic strikethrough:false underline:false color:red stroke:"2px black"'
 > ```
 >
 > In practice, this can normally be greatly simplified because most token values are inherently unambiguous.
 >
 > ```lua
-> local format = 'Arial 20px bold italic red stroke:2px black'
+> local format = 'Arial 20px bold italic red stroke:"2px black"'
 > ```
 
 ### In-Line Formatting
