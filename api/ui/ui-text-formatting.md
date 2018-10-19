@@ -10,15 +10,15 @@ Inside the text string itself, wrap the text that you want to format in brackets
 > local formatted_text = '[text to format]{formatting_string}'
 > ```
 
-The formatting string itself consists of a series of optional [component tokens](#supportedformattingcomponents) that may be specified in any order.
+The formatting string itself consists of a series of optional [tokens](#supportedformattingcomponents) that may be specified in any order.
 
 > ```lua
 > typeface size stretch weight style strikethrough underline color stroke
 > ```
 
-When the values are unambiguous, the component name may be omitted. In cases where the values may be ambiguous, include the component name and value, separated by a colon. For example: `color:red`. 
+When the values are unambiguous, the token name may be omitted. In cases where the values may be ambiguous, include the token name and value, separated by a colon. For example: `color:red`. 
 
-For values that include spaces, or for component tokens that require multiple values, use quotes to surround the values. For example: `typeface:"Courier New"` or `stroke:"2px black"`.
+For values that include spaces, or for tokens that require multiple values, use quotes to surround the values. For example: `typeface:"Courier New"` or `stroke:"2px black"`.
 
 > **Example:** Fully-defined, unambiguous formatting string
 > ```lua
@@ -46,9 +46,9 @@ Formatting strings may also be nested within other formatted text, allowing you 
 >
 > *all of the text is italic but **this text** is also bold*
 
-### Supported Formatting Components
+### Supported Formatting Tokens
 
-The following components may be included in a formatting string, in any order:
+The following tokens may be included in a formatting string, in any order:
 
 **typeface** *string*
 > The typeface used for the text. Enclose typefaces with spaces in the name in quotes.
@@ -65,7 +65,7 @@ The following components may be included in a formatting string, in any order:
 **stretch** *string* [default: `normal`]
 > The degree to which the font is stretched horizontally.
 >
-> Supported tokens, from narrowest to widest:
+> Supported token values, from narrowest to widest:
 > - `ultra_condensed`
 > - `extra_condensed`
 > - `condensed`
@@ -77,12 +77,12 @@ The following components may be included in a formatting string, in any order:
 > - `extra_expanded`
 > - `ultra_expanded`
 >
-> **Note:** Support for each token is dependent on the specified font. Not all fonts contain variants for each stretch value.
+> **Note:** Support for each token value is dependent on the specified font. Not all fonts contain variants for each stretch value.
 
 **weight** *string* [default: `normal`]
 > The density of the typeface, in terms of the lightness or heaviness of the stroke.
 >
-> Supported tokens, from lightest to heaviest:
+> Supported token values, from lightest to heaviest:
 > - `thin`
 > - `extra_light`
 > - `ultra_light`
@@ -101,7 +101,7 @@ The following components may be included in a formatting string, in any order:
 > - `extra_black`
 > - `ultra_black`
 >
-> **Note:** Support for each token is dependent on the specified font. Not all fonts contain variants for each weight value.
+> **Note:** Support for each token value is dependent on the specified font. Not all fonts contain variants for each weight value.
 
 **style** *string* [default: `normal`]
 > The style of the font face.
@@ -130,11 +130,11 @@ The following components may be included in a formatting string, in any order:
 > - **RGB(A) hex code** : For example, `#FF000099` or `#FF00CC`
 > - **keyword token** : For example, `red`
 >
-> For a complete list of supported keyword tokens, see the [CSS Color Keywords](https://drafts.csswg.org/css-color-3/#svg-color).
+> For a complete list of supported color keyword tokens, see the [CSS Color Keywords](https://drafts.csswg.org/css-color-3/#svg-color).
 
 **stroke** *size* and *color_value* [default: `none`]
 > The outside stroke to apply to the text. The supported values are the same as those for the `size` and `color` components.
 >
-> **Note:** The stroke component must always be specified unambiguously.
+> **Note:** The stroke token must always be specified unambiguously.
 >
 > For example: `stroke:"2px black"`
