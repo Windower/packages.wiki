@@ -16,7 +16,7 @@ The `memory` table has an entry for each value defined in the `types.lua` file, 
 ```lua
 local structs = require('structs')
 
-memory.some_new_structure = structs.struct({'signature here'}, {
+memory.some_new_structure = structs.struct({signature = 'signature here'}, {
     field_a = {0x000, structs.uint32},
     field_b = {0x028, structs.float},
     field_c = {0x112, structs.boolean},
