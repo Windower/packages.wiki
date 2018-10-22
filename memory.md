@@ -16,18 +16,10 @@ The `memory` table has an entry for each value defined in the `types.lua` file, 
 ```lua
 local structs = require('structs')
 
-local struct = function(info, type)
-    if type == nil then
-        return structs.struct(info)
-    end
-
-    return structs.struct(type, info)
-end
-
-memory.some_new_structure = struct({'signature here'}, {
-    field_a = {0x000, uint32},
-    field_b = {0x028, float},
-    field_c = {0x112, boolean},
+memory.some_new_structure = structs.struct({'signature here'}, {
+    field_a = {0x000, structs.uint32},
+    field_b = {0x028, structs.float},
+    field_c = {0x112, structs.boolean},
 })
 ```
 
