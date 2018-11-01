@@ -4,6 +4,7 @@
 - [Code Standards and Guidelines](Code-Standards-and-Guidelines)
 - [Addon Development](Addon-Development)
 - [Windower Commands](Windower-Commands)
+- [Packet Tutorial](Packet-Tutorial)
 
 ### Package Development
 - [Package Types](Package-Types)
