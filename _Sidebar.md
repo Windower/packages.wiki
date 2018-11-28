@@ -10,6 +10,8 @@
 - [Package Types](Package-Types)
 - [Package Manifest](Package-Manifest)
 
+### [Addons](Addons)
+
 ### [Library Reference](Library-Reference)
 - [account](account)
 - [chat](chat)
