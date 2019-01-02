@@ -1,2 +1,2 @@
 # Use
-Displays distance to current target
+This addon displays the distance (in yalms) to current target
