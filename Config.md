@@ -1,5 +1,5 @@
-# Use
-This addon automatically sets various default graphical and quality of life settings for FFXI.
+# Addon
+Automatically sets various default graphical and quality of life settings for FFXI.
 
 ## Graphical
 * Automatic Aspect Ratio adjustment to avoid stretching
