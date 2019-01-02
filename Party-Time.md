@@ -15,7 +15,7 @@
     * `/pt w r Alice`
 * /pt (b)lacklist (a)dd|(r)emove [names] - Add or remove player from you auto decline blacklist.
     * `/pt blacklist remove Bob`
-    * `/pt b a Alice`
+    * `/pt b a Charles Alice`
 * /pt auto_accept on|off - Turn on or off the auto accept invite and request function. default: on
     * `/pt auto_accept on`
 * /pt auto_decline on|off - Turn on or off the auto decline invite and request function. default: off
