@@ -4,7 +4,7 @@
 * Provide dialog for accepting and declining invites or requests and save auto accept/decline
 
 ## Commands
-* /pt (i)nvite [names] - Invite a player or players to join your party.  (ex: `/pt i Alice Bob`)
+* /pt (i)nvite [names] - Invite a player or players to join your party.\ (ex: `/pt i Alice Bob`)
 * /pt (r)equest [name] - Send an invite request to a player.  (ex: `/pt r Bob`)
 * /pt (w)hitelist (a)dd|(r)emove [names] - Add or remove player from you auto accept whitelist.  (ex: `/pt w add Alice`)
 * /pt (b)lacklist (a)dd|(r)emove [names] - Add or remove player from you auto decline blacklist.  (ex: `/pt b remove Bob`)
