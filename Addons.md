@@ -1,4 +1,3 @@
-[[under construction]]
 * [[config]]
 * [[distance]]
 * [[enternity]]
