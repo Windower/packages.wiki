@@ -1,4 +1,4 @@
-## Use
+# Use
 This addon automatically sets various default graphical and quality of life settings for FFXI.
 
 ## Graphical
