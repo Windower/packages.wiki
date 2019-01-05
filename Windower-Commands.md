@@ -39,6 +39,20 @@ Refresh the package manifest.
 
     /pkg reload
 
+### Managing [package sources](Package-Sources)
+
+Lists all currently known package sources.
+
+    /pkg listsrc
+
+Adds a new package source.
+
+    /pkg addsrc <url>
+
+Removes a package source.
+
+    /pkg removesrc <url>
+
 ## Miscellaneous Commands
 Run a specified file in the script environment.
 
