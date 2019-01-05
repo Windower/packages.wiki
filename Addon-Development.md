@@ -40,9 +40,9 @@ The `dependencies` element is used to define other libraries and services this a
 
 Only the libraries defined as other packages need to be listed as dependencies. Internal libraries like `command` and `ui` do not need to be listed as dependencies and are always available.
 
-Note that the manifest is loaded only once. If, during development, you add a new dependency you will need to reset the packages internally using the `/reset packages` command. After that you can reload. This goes for creating new addons as well, so if you only now created it and are already in-game, type `/reset packages` and then you can load your addon by typing `/load test`. It should display a message that it loaded the addon.
+Note that the manifest is loaded only once. If, during development, you add a new dependency you will need to reset the packages internally using the `/pkg reload` command. After that you can reload. This goes for creating new addons as well, so if you only now created it and are already in-game, type `/pkg reload` and then you can load your addon by typing `/load test`. It should display a message that it loaded the addon.
 ```
-> /reset packages
+> /pkg reload
 > /load test
 loaded test
 ```
@@ -95,7 +95,7 @@ But now we want to print something useful, say the current character's name, HP,
 </package>
 ```
 
-Now we need to tell the package manager that the manifest has changes - `/reset packages`. Now we can go back to editing the addon:
+Now we need to tell the package manager that the manifest has changes - `/pkg reload`. Now we can go back to editing the addon:
 ```lua
 local ui = require('ui')
 local player = require('player')
