@@ -119,7 +119,7 @@ Specifies the dimensions of the next widget to be rendered.
 
 ### Definition
 ```ts
-function ui.location(width : number, height : number)
+function ui.size(width : number, height : number)
 ```
 
 ### Parameters
