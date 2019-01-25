@@ -36,6 +36,9 @@ This object represents a type definition for a UI window state.
 **height** *number*
 > The current height of the window.
 
+**color** *[color_value](ui.color)*
+> The integer value of the background color for the window.
+
 **min_width** *number*
 > The minimum allowable width of the window.
 
