@@ -23,9 +23,6 @@ The `player` table has the following entries:
 * **player.id** : character ID
 * **player.index** : index in entities array
 <br/><br/>
-* **player.id** : character ID
-* **player.index** : index in entities array
-<br/><br/>
 * **player.hp** : Current HP
 * **player.hp_max** : Max hit point count
 * **player.hp_percent** : Current HP percentage. 0 to 100
