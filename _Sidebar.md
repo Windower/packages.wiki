@@ -36,6 +36,7 @@
 - [status_effects](status_effects)
 - [ui](ui)
 - [windower](windower)
+- [world](world)
 
 ### External Libraries
 - [reflect](https://github.com/corsix/ffi-reflect)
