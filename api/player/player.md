@@ -13,7 +13,7 @@ local player = require('player')
 
 ## Tables
 The `player` table has the following entries:
-* [**player.job_levels**](player.job_leves) : Job levels (table)
+* [**player.job_levels**](player.job_levels) : Job levels (table)
 * [**player.skills**](player.skills) : Skill information (table)
 * [**player.pos**](player.pos) : Character position information (table)
 * [**player.model**](player.model) : Character Model information (table)
