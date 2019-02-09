@@ -43,5 +43,6 @@ The `weather` table has the following entries:
 The `zone` table has the following entries:
 * **en** : English name of the zone
 * **id** : id of the zone
+* **ja** : Japanese name of the zone
 * **name** : name of the zone in client language
 * **search** : search term for the zone
