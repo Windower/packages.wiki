@@ -18,10 +18,12 @@ The `player` table has the following entries:
 * [**player.pos**](player.pos) : Character position information (table)
 * [**player.model**](player.model) : Character Model information (table)
 <br/><br/>
-* **player.id** : charcter ID
+* **player.name** : character name
+<br/><br/>
+* **player.id** : character ID
 * **player.index** : index in entities array
 <br/><br/>
-* **player.id** : charcter ID
+* **player.id** : character ID
 * **player.index** : index in entities array
 <br/><br/>
 * **player.hp** : Current HP
