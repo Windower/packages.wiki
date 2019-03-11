@@ -22,6 +22,7 @@
 - [files](files)
 - [ipc](ipc)
 - [items](items)
+- [linkshell](linkshell)
 - [lists](lists)
 - [memory](memory)
 - [pack](pack)
