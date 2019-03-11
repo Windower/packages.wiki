@@ -17,7 +17,7 @@ The `linkshell` table contains an index equal to each linkshell slot:
 * [**linkshell[2]**](#slot_index) : [slot_index] (table)
 <br/><br/>
 ## slot index
-Each `slot_index` is a table of identical keys containing the indivual value of the linkshell in slot index
+Each `slot_index` is a table of identical keys containing the indivual values for linkshell slot index
 * [**slot_index**](#color) : color (table)
 * [**slot_index**](#lsmes) : lsmes (table)
 <br/><br/>
