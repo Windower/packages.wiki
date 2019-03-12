@@ -18,12 +18,11 @@ The `linkshell` table contains an index equal to each linkshell slot:
 <br/><br/>
 ## slot index
 Each `slot_index` is a table of identical keys containing the indivual values for linkshell slot index
+* **name** : string containing the linkshell name
+* **permission** : struct containing permission data
 * [**slot_index**](#color) : color (table)
 * [**slot_index**](#lsmes) : lsmes (table)
 <br/><br/>
-* **name** : string containing the linkshell name
-* **permission** : struct containing permission data
-
 ## color
 The `color` table has the following entries:
 * **red** : int of the color red
