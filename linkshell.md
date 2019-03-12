@@ -11,7 +11,7 @@ local linkshell = require('linkshell')
 > <dependency>linkshell</dependency>
 > ```
 
-## Tables
+## tables
 The `linkshell` table contains an index equal to each linkshell slot:
 * [**linkshell[1]**](#slot_index) : [slot_index] (table)
 * [**linkshell[2]**](#slot_index) : [slot_index] (table)
