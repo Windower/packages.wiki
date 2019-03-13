@@ -1,3 +1,7 @@
+> ❗ **Warning**
+> 
+> Writing to memory can be dangerous. It can corrupt internal game state and crash your game, or worse. This goes for any kind of memory editing, whether through this library or via FFI or other means. Proceed with caution.
+
 This library handles memory interactions (both reading and writing). Despite being a low level feature it is a high-level library which works off of [custom defined types](../blob/master/memory/types.lua). If you want a low level library to access memory you can use LuaJIT's native [`ffi` library](http://luajit.org/ext_ffi.html).
 
 ```lua
@@ -17,15 +21,20 @@ The `memory` table has an entry for each value defined in the `types.lua` file, 
 local structs = require('structs')
 
 memory.some_new_structure = structs.struct({signature = 'signature here'}, {
-    field_a = {0x000, structs.uint32},
-    field_b = {0x028, structs.float},
-    field_c = {0x112, structs.boolean},
+    some_int_field    = {0x000, structs.uint32},      -- could be a type indicator
+    some_float_field  = {0x01C, structs.float},       -- could be the value
+    some_bool_field   = {0x088, structs.boolean},     -- could be a flag indicating whether the mechanism is active
+    some_string_field = {0x0A0, structs.string(0x20), -- could be a comment about the last status
 })
 ```
 
 The resulting structure can be used as you would any Lua table:
 ```lua
-if memory.some_new_structure.field_c then
-    print(('Type: %u, value: %f'):format(memory.some_new_structure.field_a, memory.some_new_structure.field_b))
+if memory.some_new_structure.some_bool_field then
+    print(('Type: %u, value: %f'):format(
+        memory.some_new_structure.some_int_field,
+        memory.some_new_structure.some_float_field
+    ))
+    memory.some_new_structure.some_string_field = 'has been checked'
 end
 ```
