@@ -31,7 +31,7 @@
 - [player](player)
 - [resources](resources)
 - [scanner](scanner)
-- [sets](sets)
+- [set](set)
 - [settings](settings)
 - [shared](shared)
 - [status_effects](status_effects)
