@@ -19,7 +19,7 @@
 - [enumerable](enumerable)
 - [equipment](equipment)
 - [event](event)
-- [files](files)
+- [file](file)
 - [ipc](ipc)
 - [items](items)
 - [linkshell](linkshell)
