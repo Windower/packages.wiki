@@ -9,6 +9,8 @@ Provides access to various Windower variables, such as information about the Win
 <br /><br />
 * **windower.scripts_path** : the path to the user script folder
 * **windower.client_path** : the path to the FFXI client
+* **windower.package_path** : the path to the current package
+* **windower.user_path** : the path to user folder for the current addon
 <br /><br />
 * **windower.settings.client_size.width** : pixel width of the client window
 * **windower.settings.client_size.height** : pixel height of the client window
