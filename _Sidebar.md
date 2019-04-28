@@ -11,6 +11,18 @@
 - [Package Manifest](Package-Manifest)
 
 ### [Addons](Addons)
+- [config](config)
+- [distance](distance)
+- [enternity](enternity)
+- [fps](fps)
+- [ime](ime)
+- [logger](logger)
+- [party_time](party_time)
+- [send](send)
+- [target_info](target_info)
+- [terminate](terminate)
+- [window_title](window_title)
+
 
 ### [Library Reference](Library-Reference)
 - [account](account)
