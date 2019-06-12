@@ -20,6 +20,10 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 > 🔹 Use four spaces for code files.<br>
 > 🔹 Use two spaces for XML files.
 
+❌ Do not use double quotes for any strings.
+
+✔️ Do use single quotes for all strings.
+
 ### Variable Scoping
 ✔️ Do use `local` wherever possible, variables should have as narrow a scope as is required.
 
@@ -27,6 +31,9 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 
 ### Variable Naming
 ✔️ Do use `snake_case` instead of `camelCase` or `PascalCase`.
+
+✔️ Do use an underscore to mark unused variables in function signatures.
+> For example, `function(_, k) return data[k] end`.
 
 ✔️ Do use ***value*** over ***value*_current**. 
 > For example, `exp` and not `exp_current`.
@@ -41,7 +48,7 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 > `require('library')` should not have any effect other than its return value.
 
 🔹 Exceptions to that are services. 
-> Services may require global state to avoid the garbage collector removing data that is shared across packages using the `shared` library. The results of `shared.new` should be global, as should the table containing the data and environment of the shared data server.
+> Services may require global state to avoid the garbage collector removing data that is shared across packages using the `shared` library. The results of `shared.new` must not be collected, same as the table containing the data and environment of the shared data server. A simple way to achieve that is to make them global.
 
 ### Syntactic Salt & Sugar
 ❌ Do not use functions with literal arguments without parentheses. 
