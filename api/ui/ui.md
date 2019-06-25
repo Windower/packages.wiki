@@ -222,7 +222,7 @@ Renders a three-state checkbox widget.
 
 ### Definition
 ```ts
-function ui.check(id : string, text : string, options : table = nil) : boolean
+function ui.check(id : string, text : string, checked : boolean?, options : table = nil) : boolean
 ```
 
 ### Parameters
@@ -233,15 +233,15 @@ function ui.check(id : string, text : string, options : table = nil) : boolean
 **text** *string*
 > The text label attached to the checkbox.
 
-**options** *table* [default: `nil`]
-> A table containing optional widget parameters:
->
-> **checked** *boolean* [default: `nil`]<br/>
+**checked** *boolean*<br/>
 > Specifies the current state of the checkbox:
 >
 > - **true** : The box is checked.
 > - **false** : The box is unchecked.
 > - **nil** : The box is indeterminate.
+
+**options** *table* [default: `nil`]
+> A table containing optional widget parameters:
 >
 > **enabled** *boolean* [default: `true`]<br/>
 > Specifies whether the checkbox is enabled and can be toggled.
