@@ -94,6 +94,7 @@ But now we want to print something useful, say the current character's name, HP,
   </dependencies>
 </package>
 ```
+> Note: If you do not have a dependency already installed you will need to install the dependency manually. This is done by typing: `/install <dependency name>` i.e. `/install player`
 
 Now we need to tell the package manager that the manifest has changes - `/pkg reload`. Now we can go back to editing the addon:
 ```lua
