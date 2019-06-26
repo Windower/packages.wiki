@@ -248,11 +248,8 @@ function ui.check(id : string, text : string, checked : boolean?, options : tabl
 
 ### Return
 
-**checked** *boolean*
-> The current state of the checkbox:
-> - **true** : The box is checked.
-> - **false** : The box is unchecked.
-> - **nil** : The box is indeterminate.
+**clicked** *boolean*
+> Returns whether or not the checkbox has been clicked.
 
 <br/><br/>
 
