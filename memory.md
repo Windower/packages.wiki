@@ -18,13 +18,13 @@ local memory = require('memory')
 ## Tables
 The `memory` table has an entry for each value defined in the `types.lua` file, and this can be adjusted dynamically. If you need a memory structure that is not defined in the files you can define it by simple assignment:
 ```lua
-local structs = require('structs')
+local struct = require('struct')
 
-memory.some_new_structure = structs.struct({signature = 'signature here'}, {
-    some_int_field    = {0x000, structs.uint32},      -- could be a type indicator
-    some_float_field  = {0x01C, structs.float},       -- could be the value
-    some_bool_field   = {0x088, structs.boolean},     -- could be a flag indicating whether the mechanism is active
-    some_string_field = {0x0A0, structs.string(0x20), -- could be a comment about the last status
+memory.some_new_structure = struct.struct({signature = 'signature here'}, {
+    some_int_field    = {0x000, struct.uint32},      -- could be a type indicator
+    some_float_field  = {0x01C, struct.float},       -- could be the value
+    some_bool_field   = {0x088, struct.boolean},     -- could be a flag indicating whether the mechanism is active
+    some_string_field = {0x0A0, struct.string(0x20), -- could be a comment about the last status
 })
 ```
 
