@@ -257,7 +257,7 @@ local handle_field = function(field, visibility, x, y)
         info.y = y
     end
 
-    settings.save(options)
+    settings.save()
 end
 ```
 
@@ -296,7 +296,7 @@ local handle_field = function(field, visibility, x, y)
         info.y = y
     end
 
-    settings.save(options)
+    settings.save()
 end
 
 local test_command = command.new('test')
