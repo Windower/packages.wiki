@@ -6,6 +6,7 @@
 * [[logger]]
 * [[party_time]]
 * [[send]]
+* [[speedometer]]
 * [[target_info]]
 * [[terminate]]
 * [[timestamp]]
