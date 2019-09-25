@@ -2,7 +2,7 @@
 
     /alias <alias> <command>
 
-Creates a new alias with a given command line. `<alias>` commands can not contain spaces. Special characters are allowed. Any `[command]` containing spaces must be enclosed by quotes.
+Creates a new alias with a given command line. `<alias>` commands can not contain spaces. Special characters are allowed. Any `<command>` containing spaces must be enclosed by quotes.
 
     /unalias <alias>
 
