@@ -1,14 +1,12 @@
 ## Commands
-Create a new alias with a given command line.
 
     /alias <alias> <command>
 
-
-> `<alias>` commands can not contain spaces. Special characters are allowed. Any `[command]` containing spaces must be enclosed by quotes.
-
-Delete an existing alias.
+Creates a new alias with a given command line. `<alias>` commands can not contain spaces. Special characters are allowed. Any `[command]` containing spaces must be enclosed by quotes.
 
     /unalias <alias>
+
+Deletes an existing alias.
 
 ## Example Usage
     /alias test "/echo ding~"
