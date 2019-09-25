@@ -10,7 +10,7 @@ Deletes an existing alias.
 
 ## Example Usage
     /alias test "/echo ding~"
-> This alias creates the command `/test` which sends the input `/echo ding~`.
+This alias creates the command `/test` which sends the input `/echo ding~`.
 
     /unalias test
-> Deletes the alias command `/test`.
+Deletes the alias command `/test`.
