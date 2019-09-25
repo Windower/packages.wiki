@@ -5,6 +5,11 @@ Install one or more packages and any required dependencies.
 
     /install <package_name> [package_name ...]
 
+### Uninstall Packages.
+Uninstall one or more packages. This does not delete them from the filesystem.
+
+    /uninstall <package_name> [package_name ...]
+
 ### Updating Packages
 Update one or more packages.
 
@@ -53,7 +58,7 @@ Removes a package source.
 
     /pkg removesrc <url>
 
-## Miscellaneous Commands
+## Script Commands
 Run a specified file in the script environment.
 
     /exec <file>
@@ -65,3 +70,7 @@ Evaluate a specified chunk of Lua in the script environment.
 Reset the script environment.
 
     /reset
+
+## Other Commands
+#### [Keybinds](Keybinds)
+#### [Aliases](Aliases)
