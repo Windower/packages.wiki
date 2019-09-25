@@ -40,4 +40,4 @@ This page includes native names and unique keys for the following languages; 日
 > Assigned key combo `ctrl+alt+f1` sends the input `/echo ding~`
 
     /unbind ctrl+alt+f1
-> Deletes the keybind.
+> Deletes the keybind combination `ctrl+alt+f1`.
