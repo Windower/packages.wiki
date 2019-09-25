@@ -5,7 +5,7 @@ Install one or more packages and any required dependencies.
 
     /install <package_name> [package_name ...]
 
-### Uninstall Packages.
+### Uninstalling Packages
 Uninstall one or more packages. This does not delete them from the filesystem.
 
     /uninstall <package_name> [package_name ...]
