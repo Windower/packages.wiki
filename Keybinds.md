@@ -1,9 +1,7 @@
 ## Commands
 
     /bind <keys> <command>
-Creates a new bind of `<keys>` with the given `<command>`.
-
-> Each key in `<keys>` must be bridged with a `+`. `<command>` is one as normally written. Both allow for spacing and do not require quotation.
+Creates a new bind of `<keys>` with the given `<command>`. Each key in `<keys>` must be bridged with a `+`. `<command>` is one as normally written. Both allow for spacing and do not require quotation.
 
     /unbind <keys>
 Deletes an existing keybind of `<keys>`.
