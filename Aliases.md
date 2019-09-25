@@ -1,23 +1,14 @@
 ## Commands
-Currently there are only two commands for aliases.
+Create a new alias with a given command line.
 
-### `/alias`
-Creates a new alias with the given command line.
+    /alias <alias> <command>
 
-    /alias [alias] [command]
 
-### `/unalias`
-Deletes an existing alias.
+> `<alias>` commands can not contain spaces. Special characters are allowed. Any `[command]` containing spaces must be enclosed by quotes.
 
-    /unalias [alias]
+Delete an existing alias.
 
-## Assignment
-
-##### `[alias]` The alias command:
-> This can not contain spaces but special characters are allowed.
-
-##### `[command]` The long-handed command:
-> Any console or client command. A command line containing spaces must be enclosed by single or double quotes.
+    /unalias <alias>
 
 ## Example Usage
     /alias test "/echo ding~"
