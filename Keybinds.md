@@ -1,24 +1,18 @@
 ## Commands
 
 ### `/bind`
-Creates a new keybind with the given command.
+    /bind <keys> <command>
 
-    /bind [keys] [command]
+Creates a new keybind of <keys> with the given <command>.
+
+> Each key in `<keys>` must be bridged with a `+`. `<command>` is one as normally written. Both allow for spacing and do not require quotation.
 
 ### `/unbind`
 Deletes an existing keybind.
 
-    /unbind [keys]
+    /unbind <keys>
 
-## Key Assignment
-
-##### `[keys]` The combined keys:
-> Keys must be bridged with a `+`. Spaces are allowed and do not require quotation.
-
-##### `[command]` The assigned command:
-> Any command as it is normally written. Does not require quotation for lines containing spaces.
-
-### Modifier Keys
+## Modifier Keys
 These keys are no longer identified by the symbols used in v4.
 
 ##### Control Key:
@@ -30,14 +24,12 @@ These keys are no longer identified by the symbols used in v4.
 ##### Apps Key:
 > `menu` ; `app` ; `apps` ; `application` ; `applications`
 
-    As of 9/25/19 there is a bug preventing a bind with this key.
-
-### [Complete Key Map](Key-Map)
-This page includes the neutral/english names for key as well as the native names and unique keys for the following languages; 日本語, Deutsche, Française, and Española.
+#### [Complete Key Map](Key-Map)
+This page includes the neutral/english names for `<keys>` as well as the native keys of other supported languages.
 
 ## Example Usage
     /bind ctrl+alt+f1 /echo ding~
-> Assigned key combo `ctrl+alt+f1` sends the input `/echo ding~`
+> Assigns the key combination `ctrl+alt+f1` to send the input `/echo ding~`
 
     /unbind ctrl+alt+f1
 > Deletes the keybind combination `ctrl+alt+f1`.
