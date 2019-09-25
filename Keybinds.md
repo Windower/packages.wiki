@@ -30,7 +30,7 @@ These keys are no longer identified by the symbols used in v4.
 ##### Apps Key:
 > `menu` ; `app` ; `apps` ; `application` ; `applications`
 
-    As of 9/25/19 there is a bug preventing a bind with this key from registering.
+    As of 9/25/19 there is a bug preventing a bind with this key.
 
 ### [Complete Key Map](Key-Map)
 This page includes the neutral/english names for key as well as the native names and unique keys for the following languages; 日本語, Deutsche, Française, and Española.
