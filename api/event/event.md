@@ -10,8 +10,7 @@ local event = require('event')
 
 ## Tables
 The `event` table has the following entries:
-* [event.new](#eventnew) : Create a new event.
-* [[event.slim]] : An implementation of a lightweight and fast event mechanism.
+* [event.new](#eventnew) : Create a new event
 
 ---
 
@@ -35,33 +34,7 @@ function event.new() : event_object
 
 <br/><br/>
 
-## account.logout
-This event is triggered when logging out of a FFXI character
-
-### Definition
-```ts
-account.logout : event
-```
-
-### Event Parameters
-
-This event does not receive any parameters.
-
-<br/><br/>
-
 ## Data Entries
 
-**account.logged_in** *boolean*
-> `true` if logged in, `false` otherwise.
-
-**account.name** *string*
-> The name of the currently logged in character.
-
-**account.id** *integer*
-> The ID of the currently logged in character.
-
-**account.server** *integer*
-> The ID of the server currently logged in to.
-
-**account.server_name** *string*
-> The name of the server currently logged in to. `nil` if the server is unknown.
+**event.slim** *table*
+> Contains the same API as the root `event` table.
