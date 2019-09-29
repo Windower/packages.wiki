@@ -38,7 +38,7 @@ struct.struct({
 })
 ```
 
-Note that the `offset` is defined outside of the inner `ftype`. It is metadata of the field description, as described on the [struct definition](struct_definition#fieldmetadata) page.
+Note that the `offset` is defined outside of the inner `ftype`. It is metadata of the field description, as described on the [struct definition](struct_definition#field-metadata) page.
 
 Further we can use `struct.ptr` to define pointers to a base type:
 ```lua
@@ -117,7 +117,7 @@ Represents a boolean bit. Based on `struct.bit`, its converter simply converts `
 
 ## Info
 
-Just like individual fields can have [metadata](struct_definition#fieldmetadata), whole ftypes can also have metadata. This is most commonly used for signatures, as in the memory library:
+Just like individual fields can have [metadata](struct_definition#field-metadata), whole ftypes can also have metadata. This is most commonly used for signatures, as in the memory library:
 ```lua
 types.party = struct({signature = '6A0E8BCE89442414E8????????8B0D'}, {
     members                 = {0x2C, party_member[18]},
