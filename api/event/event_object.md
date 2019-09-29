@@ -38,7 +38,7 @@ function event_object:register(fn : function)
 
 **fn** *function*
 
-> The function to execute. Should be able to receive whichever arguments are passed in by [`trigger`](#event_objecttrigger). Multiple functions can be registered for the same event, but one function cannot be registered multiple times. It will not error, but simply have no effect, the registered function will only be executed once, and only one [`unregister`](#event_objectunregister) is required.
+> The function to execute. Should be able to receive whichever arguments are passed in by [`trigger`](#event_objecttrigger).
 
 ### Return
 
@@ -60,7 +60,7 @@ function event_object:unregister(fn : function)
 
 **fn** *function*
 
-> The function to remove from the registry. Will have no effect if the function has not yet been registered or already unregistered before.
+> The function to remove from the registry.
 
 ### Return
 

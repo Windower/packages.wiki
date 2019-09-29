@@ -104,7 +104,7 @@ function packets:register(fn : function)
 
 **fn** *function*
 
-> The function to execute. Will be called with the [packet](packet_object) parsed according to the `types.lua` file as the first argument and [packet metadata](packet_info) as the second argument. Multiple functions can be registered for the same packet category, but one function cannot be registered multiple times. It will not error, but simply have no effect, the registered function will only be executed once, and only one [`unregister`](#packetsunregister) is required.
+> The function to execute. Will be called with the [packet](packet_object) parsed according to the `types.lua` file as the first argument and [packet metadata](packet_info) as the second argument.
 
 ### Return
 
@@ -126,7 +126,7 @@ function packets:unregister(fn : function)
 
 **fn** *function*
 
-> The function to unregister. Will have no effect if the function has not yet been registered or already unregistered before.
+> The function to unregister.
 
 ### Return
 
