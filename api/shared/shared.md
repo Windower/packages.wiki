@@ -1,4 +1,4 @@
-This library handles data sharing between packages.
+This library handles data sharing between packages. For the high level [server](shared.server) and [client](shared.client) libraries refer to their own pages.
 
 ```lua
 local shared = require('shared')

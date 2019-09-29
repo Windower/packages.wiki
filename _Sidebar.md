@@ -47,6 +47,7 @@
 - [settings](settings)
 - [shared](shared)
 - [status_effects](status_effects)
+- [struct](struct)
 - [ui](ui)
 - [windower](windower)
 - [world](world)
