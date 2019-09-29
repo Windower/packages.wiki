@@ -43,6 +43,6 @@ end
 object.bits_field[22] = true -- Single bits cannot normally be assigned to like this
 ```
 
-These are the most commonly used features. There are other [converters](ftype#convertertypes) which also provide some additional behavior not normally found in LuaJIT structs.
+These are the most commonly used features. There are other [converters](ftype#converter-types) which also provide some additional behavior not normally found in LuaJIT structs.
 
 These changes were made to offer some convenience over regular `cdata`. These features try to not impair native struct performance, although it is not possible to avoid it in some cases (like string conversions).
