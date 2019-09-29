@@ -2,6 +2,7 @@
 local event = require('event')
 
 local event_object = event.new()
+local slim_event_object = event.slim.new()
 ```
 
 Event objects are used as a mechanism to call previously registered functions at certain in-game or Windower specific events.
