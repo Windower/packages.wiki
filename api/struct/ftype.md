@@ -85,21 +85,21 @@ However, this means we have to use `ffi.string` to read and `ffi.copy` to write 
 
 A converter type can be based on any underlying type (including `struct` and `array` types) and provides converters to read and write the values from and to memory.
 
-This brings us to `struct.string`, which is a function that takes a length (in bytes) and returns an ftype of the corresponding size. `struct.string(n)` creates a `char[n]` field in the underlying C data, but it also provides converter functions between Lua and C. On read it reads a null-terminated string for at most `n` characters. On write it writes at most `n-1` characters and then a null byte (or sooner, if the string ends sooner).
+This brings us to `struct.string`, which is a function that takes a size (in bytes) and returns an ftype of the corresponding size. `struct.string(size)` creates a `char[size]` field in the underlying C data, but it also provides converter functions between Lua and C. On read it reads a null-terminated string for at most `size` characters. On write it writes at most `size - 1` characters and then a null byte (or sooner, if the string ends sooner).
 
 Following is a list of types with custom converters and short descriptions:
 
-### `struct.string(n)`
+### `struct.string(size)`
 
-Represents a readable string of at most `n-1` bytes.
+Represents a readable string of at most `size - 1` bytes.
 
-### `struct.data(n)`
+### `struct.data(size)`
 
-Represents arbitrary data. Returns it in a string format, of exactly `n` bytes. Used for binary data.
+Represents arbitrary data. Returns it in a string format, of exactly `size` bytes. Used for binary data.
 
-### `struct.bits(n)`
+### `struct.bitfield(size)`
 
-Represents a bit field. Returns a table with `8*n` boolean entries. Used for flags and large bit fields (like key items).
+Represents a bit field. Returns a table with `8 * size` boolean entries. Used for flags and large bit fields (like key items).
 
 ### `struct.time`
 
@@ -107,9 +107,11 @@ Represents a time. Returns a timestamp adjusted for local time.
 
 *Note: This implementation may change.*
 
-### `struct.packed_string(n, lookup)`
+### `struct.packed_string(size, lookup)`
 
-Represents a bit-packed string. Fixed to 6-bit packing, as that seems to be the only type of bit-packed strings SE uses. However they use different lookup strings for different situations (item signatures, LS names in extdata, LS names in `/lsmes`, etc.).
+Represents a bit-packed string taking up `size` bytes. Fixed to 6-bit packing, as that seems to be the only type of bit-packed strings SE uses, so `struct.packed_string(size, lookup)` will result in a readable string of `4 / 3 * size`. This also means that `size` needs to be divisible by `3`.
+
+SE also use different lookup strings for different situations (item signatures, LS names in extdata, LS names in `/lsmes`, etc.). Examples of those can be found in the [`types.lua`](../blob/master/packet_service/types.lua) file.
 
 ### `struct.boolbit`
 
