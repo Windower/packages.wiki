@@ -22,6 +22,7 @@
 - [send](send)
 - [speedometer](speedometer)
 - [target_info](target_info)
+- [timestamp](timestamp)
 - [terminate](terminate)
 - [window_title](window_title)
 
