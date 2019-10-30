@@ -8,8 +8,8 @@ Automatically sets various default graphical, audio, and quality of life setting
 * Gamma Adjustment
 
 ## Audio
-* Effects
-* Music
+* Effects Volume
+* Music Volume
 * Footstep effects (On by default)
 
 ## Quality of Life
