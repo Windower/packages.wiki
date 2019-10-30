@@ -12,6 +12,7 @@
 
 ### [Addons](Addons)
 - [config](config)
+- [delay_me_not](delay_me_not)
 - [distance](distance)
 - [enternity](enternity)
 - [fps](fps)
@@ -19,6 +20,7 @@
 - [logger](logger)
 - [party_time](party_time)
 - [send](send)
+- [speedometer](speedometer)
 - [target_info](target_info)
 - [terminate](terminate)
 - [window_title](window_title)
