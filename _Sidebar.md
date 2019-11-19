@@ -9,6 +9,7 @@
 ### Package Development
 - [Package Types](Package-Types)
 - [Package Manifest](Package-Manifest)
+- [Package Sources](Package-Sources)
 
 ### [Addons](Addons)
 - [config](config)
