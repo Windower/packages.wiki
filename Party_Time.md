@@ -22,3 +22,16 @@
     * `/pt auto_decline off`
 * /pt default (a)sk|(w)hitelist|(b)lacklist - Set the default action for unhandled invites. default: ask
     * `/pt default ask`
+
+## User Interface Dialogs
+* Leaedr Dialog
+   * Used to select new party or alliance leader, when no name is passed for `/leader` command
+   * Has a button with the name of each valid option for new party and alliance leader.
+
+    ![](https://cdn.discordapp.com/attachments/175422058228875265/647316270672510988/select_leader_dialog.PNG)
+
+* Invite Dialog
+    * Used after reciving an invite from a user who is not on the `whitelist` or `blacklist` while the default setting is `ask`
+    * Has a `Remember <player name>` checkbox, checking this will add the user to the `whitelist` if the invite is accepted or the `blacklist` if it is declined.
+
+    ![](https://cdn.discordapp.com/attachments/175422058228875265/647316239315894282/invite_dialog.PNG)
