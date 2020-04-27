@@ -104,7 +104,7 @@ function packets:register(fn : function)
 
 **fn** *function*
 
-> The function to execute. Will be called with the [packet](packet_object) parsed according to the `types.lua` file as the first argument and [packet metadata](packet_info) as the second argument.
+> The function to execute. Will be called with the [packet_object](packet_object) parsed according to the `types.lua` file as the first argument and [packet_info](packet_info) metadata as the second argument.
 
 ### Return
 
