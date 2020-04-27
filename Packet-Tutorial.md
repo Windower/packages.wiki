@@ -10,7 +10,7 @@ The main way to interact with packets is to not. Instead most developers will us
 
 Obviously this won't work if you are interested in information that no library yet provides, or even want to write a new library which contains that information.
 
-## Packets library
+## Packet library
 
 If you know that the information you're after is not found in one of the existing libraries you need to get it from packets directly.
 
@@ -71,7 +71,7 @@ There are further mechanisms the library provides, see the [respective page](pac
 
 The packet service, like other services, will be running the entire time and gathering packet data. It does so by subscribing to the [core packet events](#core-packet-interface) which sends a raw packet with only the necessary information parsed out to a Lua function.
 
-It should never be interacted with directly, the [packets library](#packets-library) handles that and exposes all its information to the developer. This paragraph will just give an over of how it works and what it does, which will help with understanding the packets library.
+It should never be interacted with directly, the [packet library](#packets-library) handles that and exposes all its information to the developer. This paragraph will just give an over of how it works and what it does, which will help with understanding the packet library.
 
 The difference between the service and the library is that the service holds all the actual data. The library merely queries the service for it, or listens to events exposed by the service (such as incoming packet events).
 
@@ -112,14 +112,14 @@ print(legs_packet.bag_id, legs_packet.bag_index)
 
 All mechanisms discussed so far are based on the `packets` and `packet_service` packages, which are regular Lua packages. They are based on a mechanism provided by Windower core, which is an internal module called [packet](packet):
 ```lua
-local packet = require('packet')
+local packet = require('core.packet')
 ```
 
 This is a straightforward mechanism provided by Windower directly. It only exposes incoming and outgoing packet events and passes a packet object to each registered function. This object contains header information (ID, size, sequence code), some meta-information (whether or not it was injected, blocked, etc.) as well as the raw data in the form of a binary string.
 
 This binary string is parsed by the packet service to create packet objects based on the information in the `types.lua` file, which is then served up by the `packets` library.
 
-The raw events are not intended to be used by most addons, unless there are special concerns, such as for performance. Otherwise using the packets library, or, if available, the dedicated special libraries.
+The raw events are not intended to be used by most addons, unless there are special concerns, such as for performance. Otherwise using the packet library, or, if available, the dedicated special libraries.
 
 ## UDP packets
 
