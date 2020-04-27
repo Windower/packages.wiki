@@ -85,7 +85,7 @@ function command.arg.parse(description : string) : argument_object
 > name:type(options)=default
 > ```
 > 
-> The string is further enclosed in either `<>` to denote a required parameter or `[]` to denote an optional parameter. The `options` are not required and what they do depends on the `type`. The following types and options are available by default (more can be added dynamically with [command.arg.register_type](#commandargregister_type)):
+> The string is further enclosed in either `<>` to denote a required parameter or `[]` to denote an optional parameter, optional parameters must come **after** all required parameters. The `options` are not required and what they do depends on the `type`. The following types and options are available by default (more can be added dynamically with [command.arg.register_type](#commandargregister_type)):
 > * `string(pattern)`: A string parameter which must match `pattern`.
 > * `text()`: Will treat all remaining arguments as one large text, concatenating the remaining arguments by a space.
 > * `number(min,max)`: Will parse the parameter to a number and check if it's between the `min` and `max` values.
