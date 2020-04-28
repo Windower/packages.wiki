@@ -37,6 +37,7 @@
   * [command](command)
   * [equipment](equipment)
   * [items](items)
+  * [key_items](key_items)
   * [linkshell](linkshell)
   * [map](map)
   * [party](party)
