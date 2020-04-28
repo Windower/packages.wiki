@@ -1,4 +1,4 @@
-The player library provides functionality for operating on tables as lists.
+The lists library provides functionality for operating on tables as lists.
 ```lua
 local lists = require('lists')
 ```
