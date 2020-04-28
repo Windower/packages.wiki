@@ -42,12 +42,15 @@
   * [status_effects](status_effects)
   * [world](world)
 * Windower
+  * [channel](channel)
   * [event](event)
   * [ipc](ipc)
   * [memory](memory)
   * [packets](packets)
   * [scanner](scanner)
   * [settings](settings)
+  * [unicode](unicode)
+  * [serializer](serializer)
   * [shared](shared)
   * [windower](windower)
 * General
