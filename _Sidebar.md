@@ -60,6 +60,7 @@
   * [hash](hash)
   * [list](list)
   * [math](math)
+  * [os](os)
   * [pack](pack)
   * [queue](queue)
   * [set](set)
