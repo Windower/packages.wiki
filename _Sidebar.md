@@ -62,6 +62,7 @@
   * [set](set)
   * [string](string)
   * [struct](struct)
+  * [table](table)
 
 ### External Libraries
 - [reflect](https://github.com/corsix/ffi-reflect)
