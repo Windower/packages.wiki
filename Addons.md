@@ -4,6 +4,7 @@
 * [[fps]]
 * [[ime]]
 * [[logger]]
+* [[paste]]
 * [[party_time]]
 * [[send]]
 * [[speedometer]]
