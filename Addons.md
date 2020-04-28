@@ -7,6 +7,7 @@
 * [[logger]]
 * [[paste]]
 * [[party_time]]
+* [[pouches]]
 * [[send]]
 * [[speedometer]]
 * [[target_info]]
