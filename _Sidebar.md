@@ -19,6 +19,7 @@
 - [fps](fps)
 - [ime](ime)
 - [logger](logger)
+- [paste](paste)
 - [party_time](party_time)
 - [send](send)
 - [speedometer](speedometer)
