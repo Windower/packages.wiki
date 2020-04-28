@@ -36,6 +36,7 @@
   * [equipment](equipment)
   * [items](items)
   * [linkshell](linkshell)
+  * [map](map)
   * [party](party)
   * [player](player)
   * [resources](resources)
