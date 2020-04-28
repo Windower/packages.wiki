@@ -31,10 +31,3 @@ function event.new() : event_object
 **event_object** *[event_object](event_object)*
 
 > The event object associated with the specified name. Can be used to register functions to specific commands.
-
-<br/><br/>
-
-## Data Entries
-
-**event.slim** *table*
-> Contains the same API as the root `event` table.
