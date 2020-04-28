@@ -1,10 +1,7 @@
 ```lua
-local serializer = require('serializer')
+local serializer = require('core.serializer')
 ```
 
-> ❗ **Dependency Required**
+> ✔️ **Dependency Not Required**
 >
-> To use this library, you must include `serializer` in the `manifest.xml` file for your package:
-> ```xml
-> <dependency>serializer</dependency>
-> ```
+> This library does not require an explicit dependency in the `manifest.xml` file for your package.
