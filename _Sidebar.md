@@ -50,7 +50,7 @@
   * [settings](settings)
   * [shared](shared)
   * [windower](windower)
-* Data
+* General
   * [enumerable](enumerable)
   * [file](file)
   * [list](list)
