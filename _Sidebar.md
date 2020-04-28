@@ -45,6 +45,7 @@
   * [player](player)
   * [resources](resources)
   * [status_effects](status_effects)
+  * [treasure](treasure)
   * [world](world)
 * Windower
   * [channel](channel)
