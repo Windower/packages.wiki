@@ -22,6 +22,7 @@
 - [logger](logger)
 - [paste](paste)
 - [party_time](party_time)
+- [pouches](pouches)
 - [send](send)
 - [speedometer](speedometer)
 - [target_info](target_info)
