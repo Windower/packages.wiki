@@ -24,8 +24,14 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 
 ✔️ Do use single quotes for all strings.
 
+✔️ Do put spaces around all operators.
+
+✔️ Do put spaces after each comma in a function call.
+
+❌ Do not use single line code blocks, i.e. `if ... else ... end`
+
 ### Variable Scoping
-✔️ Do use `local` wherever possible, variables should have as narrow a scope as is required.
+✔️ Do use `local` wherever possible, variables should have as narrow a scope as is required. This includes function declarations.
 
 ✔️ Do use `do ... end` blocks liberally to limit scope, especially at the global or file level.
 
@@ -66,3 +72,12 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 ### Code Reuse
 ❌ Do not reimplement similar mechanisms in multiple libraries. 
 > If multiple libraries need to define the same things they would either deserve their own library or an adjustment of core mechanisms to fit those needs.
+
+### Addon Behavior
+✔️ Do make verbose chat output (i.e. "command succeeded") toggleable via settings and generally default it to off.
+> If chat output is actively displaying information the user requested via a specific command, then this doesn't apply, but consider if a UI component might work instead, as it could provide live information without cluttering chat.
+
+> If informative event based chat output is a primary function of an addon then that may be enabled by default but the addon must still offer a setting to disable it. Also, consider separate settings for each event in addition to a global on/off switch. Overly verbose or redundant output should still be avoided and placed under a verbose mode or similar setting which defaults to off, as mentioned above.
+
+✔️ Do use `client_data` over `resources` when possible.
+> client_data is the newer method and fetches data directly from the client. resources is a separately maintained database and hence has more memory and developer overhead, making it less preferable.
