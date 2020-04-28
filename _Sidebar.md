@@ -39,7 +39,7 @@
 - [ipc](ipc)
 - [items](items)
 - [linkshell](linkshell)
-- [lists](lists)
+- [list](list)
 - [memory](memory)
 - [pack](pack)
 - [packets](packets)
