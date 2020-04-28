@@ -1,4 +1,4 @@
-This library provides functions for sending and receiving information across instances of Windower via inter-process communication
+This library provides functions for sending and receiving information across instances of Windower via inter-process communication.
 
 ```lua
 local ipc = require('ipc')
