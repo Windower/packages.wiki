@@ -56,6 +56,7 @@
 * General
   * [enumerable](enumerable)
   * [file](file)
+  * [hash](hash)
   * [list](list)
   * [pack](pack)
   * [set](set)
