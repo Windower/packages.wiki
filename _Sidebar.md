@@ -15,6 +15,7 @@
 - [config](config)
 - [delay_me_not](delay_me_not)
 - [distance](distance)
+- [dress_up](dress_up)
 - [enternity](enternity)
 - [fps](fps)
 - [ime](ime)
@@ -56,6 +57,7 @@
   * [shared](shared)
   * [windower](windower)
 * General
+  * [clipboard](clipboard)
   * [enumerable](enumerable)
   * [file](file)
   * [hash](hash)
