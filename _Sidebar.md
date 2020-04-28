@@ -59,6 +59,7 @@
 * General
   * [clipboard](clipboard)
   * [enumerable](enumerable)
+  * [expression](expression)
   * [file](file)
   * [hash](hash)
   * [list](list)
