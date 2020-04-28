@@ -59,6 +59,7 @@
   * [file](file)
   * [hash](hash)
   * [list](list)
+  * [math](math)
   * [pack](pack)
   * [queue](queue)
   * [set](set)
