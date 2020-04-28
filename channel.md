@@ -1,12 +1,9 @@
 The channel library provides the core mechanism to exchange data and call functions between addons and services.
 
 ```lua
-local channel = require('channel')
+local channel = require('core.channel')
 ```
 
-> ❗ **Dependency Required**
+> ✔️ **Dependency Not Required**
 >
-> To use this library, you must include `channel` in the `manifest.xml` file for your package:
-> ```xml
-> <dependency>channel</dependency>
-> ```
+> This library does not require an explicit dependency in the `manifest.xml` file for your package.
