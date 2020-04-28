@@ -1,4 +1,4 @@
-The player library provides functionality for operating on byte data.
+The pack library provides functionality for operating on byte data.
 ```lua
 local pack = require('pack')
 ```
