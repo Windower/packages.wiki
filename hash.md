@@ -1,6 +1,6 @@
 The hash library provides functions for general purpose non-crypographic hashing.
 ```lua
-local hash = require('hash')
+local hash = require('core.hash')
 ```
 
 > ❗ **Dependency Required**
