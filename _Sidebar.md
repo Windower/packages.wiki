@@ -59,6 +59,7 @@
   * [hash](hash)
   * [list](list)
   * [pack](pack)
+  * [queue](queue)
   * [set](set)
   * [string](string)
   * [struct](struct)
