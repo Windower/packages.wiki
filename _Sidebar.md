@@ -51,6 +51,7 @@
 - [settings](settings)
 - [shared](shared)
 - [status_effects](status_effects)
+- [string.ext](string.ext)
 - [struct](struct)
 - [ui](ui)
 - [windower](windower)
