@@ -1,12 +1,9 @@
 The unicode library provides functions to convert strings between UTF-8 and FFXI's internal encoding.
 
 ```lua
-local unicode = require('unicode')
+local unicode = require('core.unicode')
 ```
 
-> ❗ **Dependency Required**
+> ✔️ **Dependency Not Required**
 >
-> To use this library, you must include `unicode` in the `manifest.xml` file for your package:
-> ```xml
-> <dependency>unicode</dependency>
-> ```
+> This library does not require an explicit dependency in the `manifest.xml` file for your package.
