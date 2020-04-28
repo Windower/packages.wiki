@@ -1,4 +1,4 @@
-This library adds functions for operating on files.
+The file library adds functions for operating on files.
 
 ```lua
 local file = require('file')
