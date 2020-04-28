@@ -1,4 +1,4 @@
-This library adds functions for enumerating things
+The enumerable library provides common operations on data structures like tables, lists, sets and others. Based on .NET's System.Linq library and aims to bring LINQ like functionality to Lua.
 
 ```lua
 local enumerable = require('enumberable')
