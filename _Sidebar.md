@@ -55,6 +55,7 @@
   * [packets](packets)
   * [scanner](scanner)
   * [settings](settings)
+  * [ui](ui)
   * [unicode](unicode)
   * [serializer](serializer)
   * [shared](shared)
