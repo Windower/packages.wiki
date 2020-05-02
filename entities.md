@@ -13,7 +13,7 @@ local entities = require('entities')
 
 ## Tables
 
-The entities table can be accessed directly with an entity's index to get the [entity_object](../blob/master/memory/types.lua#L115-L215) or `nil` if there is no entity at that position. It can also be iterated with `pairs` or `ipairs` to go through the entire entity array.
+The entities table can be accessed directly with an entity's index to get the [entity_object](entity_object) or `nil` if there is no entity at that position. It can also be iterated with `pairs` or `ipairs` to go through the entire entity array.
 
 The following helpers are also provided:
 * [entities:by_id](#entitiesby_id) Looks an entity up by its ID
