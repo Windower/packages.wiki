@@ -55,17 +55,25 @@ This event does not receive any parameters.
 
 ## Data Entries
 
-**account.logged_in** *boolean*
-> `true` if logged in, `false` otherwise.
+#### `account.logged_in` *boolean*
+Whether or not the player is currently logged in.
 
-**account.name** *string*
-> The name of the currently logged in character.
+<br/>
 
-**account.id** *integer*
-> The ID of the currently logged in character.
+#### `account.name` *string*
+The name of the currently logged in character.
 
-**account.server** *integer*
-> The ID of the server currently logged in to.
+<br/>
 
-**account.server_name** *string*
-> The name of the server currently logged in to. `nil` if the server is unknown.
+#### `account.id` *integer*
+The ID of the currently logged in character.
+
+<br/>
+
+#### `account.server` *integer*
+The ID of the server currently logged in to.
+
+<br/>
+
+#### `account.server_name` *string*
+The name of the server currently logged in to. `nil` if the server is unknown.
