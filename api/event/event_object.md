@@ -7,9 +7,9 @@ local event_object = event.new()
 Event objects are used as a mechanism to call previously registered functions at certain in-game or Windower specific events.
 
 An event object contains the following functions:
-* [event_object:register](#event_objectregister) <br/> Registers a function to execute on a certain event
-* [event_object:unregister](#event_objectunregister) <br/> Removes a function from the event registry
-* [event_object:trigger](#event_objecttrigger) <br/> Executes functions registered with the event object
+* [event_object:register](#event_objectregister) : Registers a function to execute on a certain event
+* [event_object:unregister](#event_objectunregister) : Removes a function from the event registry
+* [event_object:trigger](#event_objecttrigger) : Executes functions registered with the event object
 
 ---
 
