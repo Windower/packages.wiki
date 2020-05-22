@@ -1,7 +1,7 @@
 The user interface library renders widgets over the game window using an immediate-mode GUI.
 
 ```lua
-local ui = require('ui')
+local ui = require('core.ui')
 ```
 > ✔️ **Dependency Not Required**
 >
