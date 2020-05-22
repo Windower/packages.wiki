@@ -153,4 +153,3 @@ The following are all keys used by the `struct` library and should not be used b
 * `label` used to represent the outside visible key to use as the index on the resulting struct
 * `cname` used as the internal key to the `cdata`, which can be different from `label` in certain cases (like reserved keyword types, or [converter fields](ftype#converter-types))
 * `internal` used to designate fields internal to the `struct` library and not for outside use (used for VLA delimiters)
-* `lookup` used to look up values in a table before returning the raw value
