@@ -41,10 +41,10 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 ✔️ Do use an underscore to mark unused variables in function signatures.
 > For example, `function(_, k) return data[k] end`.
 
-✔️ Do use ***value*** over ***value*_current**. 
+✔️ Do use ***value*** over ***value*_current**.
 > For example, `exp` and not `exp_current`.
 
-✔️ Do use ***value*_*modifier*** over ***modifier*_*value***. 
+✔️ Do use ***value*_*modifier*** over ***modifier*_*value***.
 > For example, `hp_max` and not `max_hp`.
 
 ### Global State
@@ -53,11 +53,11 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 ❌ Do not modify global state for libraries.
 > `require('library')` should not have any effect other than its return value.
 
-🔹 Exceptions to that are services. 
+🔹 Exceptions to that are services.
 > Services may require global state to avoid the garbage collector removing data that is shared across packages using the `shared` library. The results of `shared.new` must not be collected, same as the table containing the data and environment of the shared data server. A simple way to achieve that is to make them global.
 
 ### Syntactic Salt & Sugar
-❌ Do not use functions with literal arguments without parentheses. 
+❌ Do not use functions with literal arguments without parentheses.
 > For example, use `foo('str')` over `foo 'str'` or any derivations thereof.
 
 ✔️ Do use `some_t:foo(...)` over `t.foo(some_t, ...)` when available.
@@ -66,11 +66,11 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 ### Performance
 ✔️ Do prefer performance over readability and elegance for libraries and services.
 
-🔹 Addons can approach this as they see fit. 
+🔹 Addons can approach this as they see fit.
 > Normally, addons should prefer readability and concise code, but performance-critical sections may reverse those priorities. Ideally there would be a comfortable middle ground.
 
 ### Code Reuse
-❌ Do not reimplement similar mechanisms in multiple libraries. 
+❌ Do not reimplement similar mechanisms in multiple libraries.
 > If multiple libraries need to define the same things they would either deserve their own library or an adjustment of core mechanisms to fit those needs.
 
 ### Addon Behavior

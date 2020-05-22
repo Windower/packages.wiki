@@ -121,7 +121,7 @@ local object = struct.new(struct.struct({
     zone_change         = {data = event.new()},
 }))
 
-packets.incoming[0x00A]:register(function()
+packet.incoming[0x00A]:register(function()
     object.zone_change:trigger()
 end)
 ```

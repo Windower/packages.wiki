@@ -50,7 +50,7 @@ function ui.display(fn : function)
 **fn** *function*
 
 > A function that contains UI widget calls and other supporting logic.
-> 
+>
 > **Note:** Performance Considerations<br/>
 > All code included in this function is called every time a frame is rendered. Consider the performance impact and move logic that does not really need to run that frequently outside the `ui.display` function.
 
@@ -300,7 +300,7 @@ function ui.edit(id : string, text : string, options : table = nil) : string
 
 **options** *table* [default: `nil`]
 > A table containing optional widget parameters:
-> 
+>
 > `need to add missing edit params`
 >
 > **enabled** *boolean* [default: `true`]<br/>
@@ -449,7 +449,7 @@ function ui.text(text : string, options : table = nil)
 
 **options** *table* [default: `nil`]
 > A table containing optional widget parameters:
-> 
+>
 > **color** *color_value* [default: `ui.color.white`]<br/>
 > The integer value of the color for the text.
 

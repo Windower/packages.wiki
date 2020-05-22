@@ -32,7 +32,7 @@ The structure of the XML should look like this:
       <dependency>entities</dependency>
       <dependency>lists</dependency>
       <dependency>packet_service</dependency>
-      <dependency>packets</dependency>
+      <dependency>packet</dependency>
       <dependency>resources</dependency>
       <dependency>settings</dependency>
     </dependencies>

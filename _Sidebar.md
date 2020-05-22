@@ -52,7 +52,7 @@
   * [event](event)
   * [ipc](ipc)
   * [memory](memory)
-  * [packets](packets)
+  * [packet](packet)
   * [scanner](scanner)
   * [settings](settings)
   * [ui](ui)
