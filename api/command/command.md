@@ -1,7 +1,7 @@
 This library handles command registration for use from within the FFXI chat log or the Windower console.
 
 ```lua
-local command = require('command')
+local command = require('core.command')
 ```
 
 > ✔️ **Dependency Not Required**
