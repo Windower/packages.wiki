@@ -356,3 +356,67 @@ scanner.scan('ABCDEF', 'FFXiMain.dll')
 
 scanner.scan('ABCDEF', 'polcore.dll')
 ```
+
+## Memory
+
+Like the `struct` library is meant to abstract away some difficulties of the `ffi` library, so the `memory` library is meant to abstract away some difficulties of the `scanner` library.
+
+It automates linking structs to function signatures by defining them into its own [`types.lua`](https://github.com/Windower/packages/blob/master/libraries/memory/types.lua) file. An example entry looks like this:
+
+```lua
+types.tell_history = struct({signature = '8B0D????????85C9740F8B15'}, {
+    recipient_count         = {0x004, uint16},
+    recipients              = {0x008, pc_name[8]}, -- last 8 /tell recipients
+    _dupe_recipient_count   = {0x088, uint16},
+    _dupe_recipients        = {0x08C, pc_name[8]},
+    chatlog_open            = {0x10D, bool},
+    chatmode_tell_target    = {0x10E, pc_name}, -- Only set when /chatmode tell
+    senders                 = {0x11E, pc_name[8]},
+})
+```
+
+*[Note: This code uses some localized types and functions, such as `struct.struct`, which is just called `struct` here, and `pc_name` which is an alias for `struct.string(0x10)` and so on.]*
+
+As this shows, the signature is specified as part of the optional first metadata argument to the `struct.struct` function. This is enough for the `memory` library to perform searches (in all standard FFXI modules) and include that type in the base table. Which means it can now be accessed like this:
+
+```lua
+local memory = require('memory')
+
+print(memory.tell_history.recipients[3]) -- Will print the /tell recipient at the fourth place in your saved history
+```
+
+So a number of things happen here. First, the signature is searched for in several modules. Once found, the address is converted to a struct as defined in the table above. Then the `recipients` field is accessed, which is an array of strings. Then the third index (fourth entry) is retrieved, and the automatic `char` array to string conversion kicks in and it will display the respective recipient's name.
+
+This is all that is needed to use the `memory` library in its basic form. It has a few additional features, such as defining new structs with their own signature and adding them. If you have the signature of something that is useful to you but you don't think it might be useful to the broader community you may not want to have it in the `memory` library itself, instead you can just add this to your own addon:
+
+```lua
+local memory = require('memory')
+local struct = require('struct')
+
+memory.new_struct = struct.struct({signature = 'ABCDEF'}, {
+    foo = {0x00, struct.int32},
+    bar = {0x04, struct.bool},
+    baz = {0x08, struct.double},
+    moo = {0x10, struct.string(10)},
+})
+
+print(memory.new_struct.moo) -- Will print the string at the address after that signature + 0x10
+```
+
+Now you can access it like any other struct defined in the `type.lua` file.
+
+Occasionally function signatures will not lead to the required address directly, but sometimes you need to dereference the result further. This can be achieved by specifying an `offsets` field. Here is an example from the `types.lua` file for the `target` structure:
+
+```lua
+types.target = struct({signature = '53568BF18B480433DB3BCB75065E33C05B59C38B0D&', offsets = {0x18, 0x00}}, {
+    window                  = {0x08, ptr()},
+    name                    = {0x14, npc_name},
+    entity                  = {0x48, ptr(entity)},
+    id                      = {0x60, entity_id},
+    hp_percent              = {0x64, uint8},
+})
+```
+
+In this case we have a signature `sig` that ends with `&` and has two offset parameters (`0x18` and `0x00`). What this means is that first, executable memory is searched for `sig`. If that is found, it takes the address of the end of the signature (since a `&` was specified). Next, it adds `0x18` to it and takes the four byte value at that location. Next it adds `0x00` to it and takes the four byte value at that location. Since those were all specified offsets, this is the returned value.
+
+The result is then the struct that the game uses to hold and display the target information.
