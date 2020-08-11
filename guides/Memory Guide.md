@@ -308,7 +308,7 @@ local ftype = struct.struct({size = 0x7C}, {
 
 ## Scanner
 
-The scanner lib is there to find addresses. Some explications use memory addresses (also called memlocs) which usually have to be updated between FFXI updates. A more stable alternative is to use function signatures. Since obtaining signatures is not an easy thing to explain this guide will omit that. If you need one it may be best to jump onto our Discord server to contact us to help you find one, if it exists.
+The scanner lib is there to find addresses. Some applications and addons use memory addresses (also called memlocs) which usually have to be updated between FFXI updates. A more stable alternative is to use function signatures. Since obtaining signatures is not an easy thing to explain this guide will omit that. If you need one it may be best to jump onto our Discord server to contact us to help you find one, if it exists.
 
 If you do have the signature though, you can use the `scanner` library to find the address:
 
