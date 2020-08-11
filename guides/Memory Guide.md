@@ -313,7 +313,7 @@ The scanner lib is there to find addresses. Some explications use memory address
 If you do have the signature though, you can use the `scanner` library to find the address:
 
 ```lua
-local scanner = require('scanner')
+local scanner = require('core.scanner')
 
 local ptr = scanner.scan(signature)
 ```
