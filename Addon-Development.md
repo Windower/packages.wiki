@@ -64,7 +64,7 @@ loaded test
 Windower 5 has an immediate GUI framework, unlike Windower 4 and many other GUI frameworks out there. For a developer that means there is a displaying function which is called on each frame which dictates which objects live where and how they appear.
 
 ```lua
-local ui = require('ui')
+local ui = require('core.ui')
 
 ui.display(function()
     ui.text('Testing!')
@@ -73,7 +73,7 @@ end)
 
 Reloading the addon now will simply display `Testing!` in the top-left of the screen. To adjust its position we just use the [`ui.location`](ui.location) function:
 ```lua
-local ui = require('ui')
+local ui = require('core.ui')
 
 ui.display(function()
     ui.location(300, 30)
@@ -98,7 +98,7 @@ But now we want to print something useful, say the current character's name, HP,
 
 Now we need to tell the package manager that the manifest has changes - `/pkg reload`. Now we can go back to editing the addon:
 ```lua
-local ui = require('ui')
+local ui = require('core.ui')
 local player = require('player')
 
 ui.display(function()
@@ -111,7 +111,7 @@ Now if we're logged in, this will display the player name. Once we log out, it w
 
 We can now expand it to display more information:
 ```lua
-local ui = require('ui')
+local ui = require('core.ui')
 local player = require('player')
 
 ui.display(function()
@@ -145,7 +145,7 @@ Now let's assume we want to handle visibility and position of each piece of info
 
 First we need to adjust our display function to check the visibility and position before displaying an item:
 ```lua
-local ui = require('ui')
+local ui = require('core.ui')
 local player = require('player')
 
 local options = {
@@ -272,7 +272,7 @@ Here a final recap of our entire addon that we wrote during this guide:
 local settings = require('settings')
 local command = require('command')
 local player = require('player')
-local ui = require('ui')
+local ui = require('core.ui')
 
 local defaults = {
     name = { x = 300, y = 30, show = true },
