@@ -12,6 +12,7 @@
 - [Package Sources](Package-Sources)
 
 ### [Addons](Addons)
+- [burdometer](burdometer)
 - [config](config)
 - [delay_me_not](delay_me_not)
 - [distance](distance)
@@ -20,14 +21,15 @@
 - [fps](fps)
 - [ime](ime)
 - [logger](logger)
-- [paste](paste)
 - [party_time](party_time)
+- [paste](paste)
 - [pouches](pouches)
 - [send](send)
+- [shortcuts](shortcuts)
 - [speedometer](speedometer)
 - [target_info](target_info)
-- [timestamp](timestamp)
 - [terminate](terminate)
+- [timestamp](timestamp)
 - [window_title](window_title)
 
 
