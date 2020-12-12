@@ -1,2 +1,1 @@
-# Addon
-Provides command to paste into game chat from clipboard.
+This addon provides only a `/paste` command to paste into the in-game chat from the clipboard. It does not provide key bindings by default. So to make `Ctrl`+`V` work you need to bind it manually with `/bind ctrl+v /paste`, or whatever other combination you want for it.
