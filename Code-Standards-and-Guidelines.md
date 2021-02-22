@@ -81,3 +81,6 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 
 ✔️ Do use `client_data` over `resources` when possible.
 > client_data is the newer method and fetches data directly from the client. resources is a separately maintained database and hence has more memory and developer overhead, making it less preferable.
+
+✔️ Do make user-facing settings and interactions language-agnostic when possible.
+> For example, use `.name` or equivalent for commands or settings that a user may interact with. For internal mechanisms, specifying the language explicitly may be preferable.
