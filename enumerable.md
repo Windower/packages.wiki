@@ -6,7 +6,7 @@ local enumerable = require('enumberable')
 
 > ❗ **Dependency Required**
 >
-> To use this library, you must include `enumberable` in the `manifest.xml` file for your package:
+> To use this library, you must include `enumerable` in the `manifest.xml` file for your package:
 > ```xml
-> <dependency>enumberable</dependency>
+> <dependency>enumerable</dependency>
 > ```
