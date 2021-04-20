@@ -8,9 +8,9 @@ Stable build
 * There is currently no stable build. This will change after the alpha phase.
 
 Development build
-* [Installer](http://files.windower.net/5/core/test/windower.msi)
-* [Zip](http://files.windower.net/5/core/test/windower.zip)
-* [Zip (Portable)](http://files.windower.net/5/core/test/windower.portable.zip)
+* [Installer](https://files.windower.net/5/core/test/windower.msi)
+* [Zip](https://files.windower.net/5/core/test/windower.zip)
+* [Zip (Portable)](https://files.windower.net/5/core/test/windower.portable.zip)
 
 ## Getting Started
 Before starting to develop Lua packages for Windower 5, familiarize yourself with the architectural changes and basic operational information:
