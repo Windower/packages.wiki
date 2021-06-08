@@ -21,10 +21,10 @@
     * `/pt looter Bob`
 * /pt breakup party|alliance - Disband your party or Dissolve your alliance.
     * `/pt breakup party`
-* /pt whitelist (a)dd|(r)emove [names] - Add or remove player from you auto accept whitelist.
+* /pt whitelist (a)dd|(r)emove [names] - Add or remove player from your auto accept whitelist.
     * `/pt whitelist add Bob`
     * `/pt whitelist r Alice`
-* /pt blacklist (a)dd|(r)emove [names] - Add or remove player from you auto decline blacklist.
+* /pt blacklist (a)dd|(r)emove [names] - Add or remove player from your auto decline blacklist.
     * `/pt blacklist remove Bob`
     * `/pt blacklist a Charles Alice`
 * /pt auto_accept_enable true|false - Turn on or off the auto accept invite and request function. default: on
