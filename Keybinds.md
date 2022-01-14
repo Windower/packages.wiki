@@ -6,6 +6,9 @@ Creates a new bind of `<keys>` with the given `<command>`. Each key in `<keys>` 
     /unbind <keys>
 Deletes an existing keybind of `<keys>`.
 
+    /listbinds
+Will list all the current binds.
+
 ## Key Syntax
 Modifier keys are no longer identified by the symbols used in v4. These are `Control`, `Alt`, `Windows`, `Apps`.
 
