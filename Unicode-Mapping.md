@@ -26,6 +26,7 @@ Shift-JIS | Unicode | Description
 0xEF 0x2C | U+E00D | \[Non\] (French)
 0xEF 0x2D | U+E00E | \[EIN\] (German)
 0xEF 0x2E | U+E00F | \[AUS\] (German)
+0xEF 0x2E | U+E00F | \[AUS\] (German)
 
 Control Code Extensions
 ------
@@ -33,8 +34,7 @@ Shift-JIS | Unicode | Description
 --- | --- | ---
 0x1E 0x*XX* | U+F601-U+F6FF | Color Group 1
 0x1F 0x*XX* | U+F701-U+F7FF | Color Group 2
-0x7F 0x31 | U+F800 | Wait for Enter
-0x7F 0x31 0x*XX* | U+F8*XX* | Wait for Enter (*XX* second delay)
+0x7F 0x31 | U+F831 | Wait for Enter
 
 Auto-translate Phrases
 ------
@@ -52,14 +52,14 @@ Unicode Latin-1 Supplement/ISO-8859-1 Variants
 
 Shift-JIS | Unicode | Description
 --- | --- | ---
-0x87 0xC6 | U+F3A7 | Halfwidth Section Sign: §
-0x87 0xC7 | U+F3A8 | Halfwidth Diaeresis: ¨
-0x87 0xCF | U+F3B0 | Halfwidth Degree Sign: °
-0x87 0xD0 | U+F3B1 | Halfwidth Plus or Minus Sign: ±
-0x87 0xD3 | U+F3B4 | Halfwidth Acute Accent: ´
-0x87 0xD5 | U+F3B6 | Halfwidth Pilcrow Sign: ¶
-0x88 0x57 | U+F3D7 | Halfwidth Multiplication Sign: ×
-0x88 0x77 | U+F3F7 | Halfwidth Division Sign: ÷
+0x85 0x67 | U+F3A7 | Halfwidth Section Sign: §
+0x85 0x68 | U+F3A8 | Halfwidth Diaeresis: ¨
+0x85 0x70 | U+F3B0 | Halfwidth Degree Sign: °
+0x85 0x71 | U+F3B1 | Halfwidth Plus or Minus Sign: ±
+0x85 0x74 | U+F3B4 | Halfwidth Acute Accent: ´
+0x85 0x76 | U+F3B6 | Halfwidth Pilcrow Sign: ¶
+0x85 0xB6 | U+F3D7 | Halfwidth Multiplication Sign: ×
+0x85 0xD6 | U+F3F7 | Halfwidth Division Sign: ÷
 
 Unicode General Punctuation Variants
 ------
@@ -67,11 +67,11 @@ Unicode General Punctuation Variants
 
 Shift-JIS | Unicode | Description
 --- | --- | ---
-0x87 0xB0 | U+F418 | Halfwidth Left Single Quotation Mark: ‘
-0x87 0xB1 | U+F419 | Halfwidth Right Single Quotation Mark: ’
-0x87 0xB2 | U+F41C | Halfwidth Left Double Quotation Mark: “
-0x87 0xB3 | U+F41D | Halfwidth Right Double Quotation Mark: ”
-0x88 0x99 | U+F420 | Halfwidth Dagger: †
-0x88 0x9A | U+F421 | Halfwidth Double Dagger: ‡
-0x88 0x98 | U+F426 | Halfwidth Horizontal Ellipsis: …
-0x88 0x9C | U+F430 | Halfwidth Per Mille Sign: ‰
+0x85 0x51 | U+F418 | Halfwidth Left Single Quotation Mark: ‘
+0x85 0x52 | U+F419 | Halfwidth Right Single Quotation Mark: ’
+0x85 0x53 | U+F41C | Halfwidth Left Double Quotation Mark: “
+0x85 0x54 | U+F41D | Halfwidth Right Double Quotation Mark: ”
+0x85 0x46 | U+F420 | Halfwidth Dagger: †
+0x85 0x47 | U+F421 | Halfwidth Double Dagger: ‡
+0x85 0x45 | U+F426 | Halfwidth Horizontal Ellipsis: …
+0x85 0x49 | U+F430 | Halfwidth Per Mille Sign: ‰
