@@ -30,6 +30,10 @@ The [packages](https://github.com/Windower/packages/) repository comes with an [
 
 ❌ Do not use single line code blocks, i.e. `if ... else ... end`
 
+✔️ Do try to match the style of existing code if not specified in here
+
+> 🔹 If existing code conflicts, prefer matching the style of libraries and services over other addons.
+
 ### Variable Scoping
 ✔️ Do use `local` wherever possible, variables should have as narrow a scope as is required. This includes function declarations.
 
